@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      autoReload="false"
+      throwExceptions="false"
+      internalLogToConsole="false">
+  <targets>
+    <target name="logconsole"
+            xsi:type="UnityConsole"
+            layout="${longdate} [${uppercase:${level}}] ${logger} - ${message}${onexception:inner= ${exception:format=ToString}}" />
+    <target name="logfile"
+            xsi:type="File"
+            fileName="${persistent-data-path}/Logs/farm-rpg.log"
+            layout="${longdate} [${uppercase:${level}}] ${logger} - ${message}${onexception:inner= ${exception:format=ToString}}"
+            keepFileOpen="true"
+            concurrentWrites="false"
+            archiveEvery="Day"
+            maxArchiveFiles="7" />
+  </targets>
+  <rules>
+    <logger name="*" minlevel="Debug" writeTo="logconsole" />
+    <logger name="*" minlevel="Info" writeTo="logfile" />
+  </rules>
+</nlog>

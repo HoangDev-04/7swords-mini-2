@@ -1,0 +1,8 @@
+key,type,description,default,en-US,vi-VN
+ui.title,string,,Framework Demo,Framework Demo,Framework Demo
+game.hello,string,,Hello {0}!,Hello {0}!,Xin chào {0}!
+game.score,string,,Score: {0},Score: {0},Điểm: {0}
+ui.start,string,,Start Game,Start Game,Bắt đầu chơi
+ui.settings,string,,Settings,Settings,Cài đặt
+ui.confirm,string,,Confirm,Confirm,Xác nhận
+ui.cancel,string,,Cancel,Cancel,Hủy

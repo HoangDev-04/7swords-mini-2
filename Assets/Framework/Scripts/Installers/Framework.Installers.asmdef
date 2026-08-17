@@ -1,0 +1,22 @@
+{
+    "name": "Framework.Installers",
+    "rootNamespace": "Framework.Installers",
+    "references": [
+        "Framework.Domain",
+        "Framework.Application",
+        "Framework.Infrastructure",
+        "Framework.Presentation",
+        "Reflex",
+        "Loxodon.Framework",
+        "Loxodon.Log"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

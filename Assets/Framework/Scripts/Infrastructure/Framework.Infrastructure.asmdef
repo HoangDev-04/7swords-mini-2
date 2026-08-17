@@ -1,0 +1,24 @@
+{
+    "name": "Framework.Infrastructure",
+    "rootNamespace": "Framework.Infrastructure",
+    "references": [
+        "Framework.Domain",
+        "Framework.Application",
+        "EasySave3",
+        "Unity.InputSystem",
+        "UnityEngine.UI",
+        "Reflex",
+        "Loxodon.Framework",
+        "Loxodon.Log",
+        "Loxodon.Log.NLogger"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

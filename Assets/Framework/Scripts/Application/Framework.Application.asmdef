@@ -1,0 +1,16 @@
+{
+    "name": "Framework.Application",
+    "rootNamespace": "Framework.Application",
+    "references": [
+        "Framework.Domain"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

@@ -1,0 +1,13 @@
+﻿{
+  "name": "Code.Infrastructure",
+  "rootNamespace": "Code.Infrastructure",
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}
