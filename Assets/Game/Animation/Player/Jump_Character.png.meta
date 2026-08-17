@@ -1,0 +1,6721 @@
+fileFormatVersion: 2
+guid: a1e670113a486e3448ab6749201d068f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3157431153369879169
+    second: Jump_Character_0
+  - first:
+      213: 2751486333638005295
+    second: Jump_Character_1
+  - first:
+      213: -2354448813691189719
+    second: Jump_Character_2
+  - first:
+      213: -4726699685683181242
+    second: Jump_Character_3
+  - first:
+      213: -1760163233050059692
+    second: Jump_Character_4
+  - first:
+      213: 8969809835595681672
+    second: Jump_Character_5
+  - first:
+      213: -5062766047155858166
+    second: Jump_Character_6
+  - first:
+      213: -7632192351256683116
+    second: Jump_Character_7
+  - first:
+      213: -9177254390036837565
+    second: Jump_Character_8
+  - first:
+      213: 1114461915759521815
+    second: Jump_Character_9
+  - first:
+      213: 4348926945599232996
+    second: Jump_Character_10
+  - first:
+      213: 6706139371259546425
+    second: Jump_Character_11
+  - first:
+      213: 6874110781106787455
+    second: Jump_Character_12
+  - first:
+      213: 515682810536796799
+    second: Jump_Character_13
+  - first:
+      213: 4407626243148131634
+    second: Jump_Character_14
+  - first:
+      213: -3190721757914233076
+    second: Jump_Character_15
+  - first:
+      213: -45142780236597859
+    second: Jump_Character_16
+  - first:
+      213: 5031231383816089089
+    second: Jump_Character_17
+  - first:
+      213: 4385446142422624766
+    second: Jump_Character_18
+  - first:
+      213: 9140544619767827366
+    second: Jump_Character_19
+  - first:
+      213: -8640807240704698789
+    second: Jump_Character_20
+  - first:
+      213: -8066418941237071567
+    second: Jump_Character_21
+  - first:
+      213: -5777173975179586001
+    second: Jump_Character_22
+  - first:
+      213: -6611384825502837303
+    second: Jump_Character_23
+  - first:
+      213: 4940952165595586393
+    second: Jump_Character_24
+  - first:
+      213: -8532884987146868408
+    second: Jump_Character_25
+  - first:
+      213: 7459310957328734638
+    second: Jump_Character_26
+  - first:
+      213: -6200214251508458512
+    second: Jump_Character_27
+  - first:
+      213: -5741473542780399090
+    second: Jump_Character_28
+  - first:
+      213: 3046914293263445047
+    second: Jump_Character_29
+  - first:
+      213: 941448460817265220
+    second: Jump_Character_30
+  - first:
+      213: -4979776387592988138
+    second: Jump_Character_31
+  - first:
+      213: -1491003698640833152
+    second: Jump_Character_32
+  - first:
+      213: 7104836382854974319
+    second: Jump_Character_33
+  - first:
+      213: 8345266982948441766
+    second: Jump_Character_34
+  - first:
+      213: -1133357389590031391
+    second: Jump_Character_35
+  - first:
+      213: -5266824944996684328
+    second: Jump_Character_36
+  - first:
+      213: 4822907282674125675
+    second: Jump_Character_37
+  - first:
+      213: 8417409013213632487
+    second: Jump_Character_38
+  - first:
+      213: -2111137327984002902
+    second: Jump_Character_39
+  - first:
+      213: 5352527668351143246
+    second: Jump_Character_40
+  - first:
+      213: -2605599843683725715
+    second: Jump_Character_41
+  - first:
+      213: 4853735551792281707
+    second: Jump_Character_42
+  - first:
+      213: 8087809605170668478
+    second: Jump_Character_43
+  - first:
+      213: 2367054387907925905
+    second: Jump_Character_44
+  - first:
+      213: -792013371383205335
+    second: Jump_Character_45
+  - first:
+      213: -6879085686195431719
+    second: Jump_Character_46
+  - first:
+      213: -518534540400021566
+    second: Jump_Character_47
+  - first:
+      213: 5977258770844638971
+    second: Jump_Character_48
+  - first:
+      213: -2574260040353908210
+    second: Jump_Character_49
+  - first:
+      213: -4621997237278148194
+    second: Jump_Character_50
+  - first:
+      213: -935568179894814574
+    second: Jump_Character_51
+  - first:
+      213: -1726739361210483427
+    second: Jump_Character_52
+  - first:
+      213: -8767572002307153068
+    second: Jump_Character_53
+  - first:
+      213: 2550867633787552555
+    second: Jump_Character_54
+  - first:
+      213: -3087316228982413240
+    second: Jump_Character_55
+  - first:
+      213: 252358965661242454
+    second: Jump_Character_56
+  - first:
+      213: 4870120348931575990
+    second: Jump_Character_57
+  - first:
+      213: -348196917972611092
+    second: Jump_Character_58
+  - first:
+      213: -3786875846648201514
+    second: Jump_Character_59
+  - first:
+      213: 8470878204192665667
+    second: Jump_Character_60
+  - first:
+      213: 5720480450214879600
+    second: Jump_Character_61
+  - first:
+      213: 8671998774919811463
+    second: Jump_Character_62
+  - first:
+      213: -3962338378975183276
+    second: Jump_Character_63
+  - first:
+      213: 5183469209833207392
+    second: Jump_Character_64
+  - first:
+      213: 5744335166945516477
+    second: Jump_Character_65
+  - first:
+      213: -2964265042380515885
+    second: Jump_Character_66
+  - first:
+      213: -8044128426180311560
+    second: Jump_Character_67
+  - first:
+      213: 837693959081341847
+    second: Jump_Character_68
+  - first:
+      213: -7594848797283884536
+    second: Jump_Character_69
+  - first:
+      213: 1558555062817352848
+    second: Jump_Character_70
+  - first:
+      213: -7725837396461452149
+    second: Jump_Character_71
+  - first:
+      213: 6381685129423691096
+    second: Jump_Character_72
+  - first:
+      213: -8681332693363115473
+    second: Jump_Character_73
+  - first:
+      213: -8776286999010998062
+    second: Jump_Character_74
+  - first:
+      213: -3717518874277744406
+    second: Jump_Character_75
+  - first:
+      213: -1280370822886383883
+    second: Jump_Character_76
+  - first:
+      213: 6741396505174318516
+    second: Jump_Character_77
+  - first:
+      213: -3722212968631700321
+    second: Jump_Character_78
+  - first:
+      213: 7627691096664269757
+    second: Jump_Character_79
+  - first:
+      213: 1692815439416085753
+    second: Jump_Character_80
+  - first:
+      213: 2561261237124997681
+    second: Jump_Character_81
+  - first:
+      213: 4555083946578584548
+    second: Jump_Character_82
+  - first:
+      213: -8272698283130649801
+    second: Jump_Character_83
+  - first:
+      213: -2404984844445990298
+    second: Jump_Character_84
+  - first:
+      213: -8900421797727719072
+    second: Jump_Character_85
+  - first:
+      213: -625869923014720479
+    second: Jump_Character_86
+  - first:
+      213: 7350243215157107792
+    second: Jump_Character_87
+  - first:
+      213: -3900658190710632679
+    second: Jump_Character_88
+  - first:
+      213: -1560874614086270098
+    second: Jump_Character_89
+  - first:
+      213: 3650940356315207554
+    second: Jump_Character_90
+  - first:
+      213: -799538743011847819
+    second: Jump_Character_91
+  - first:
+      213: 4486904468860841910
+    second: Jump_Character_92
+  - first:
+      213: -972413047826378576
+    second: Jump_Character_93
+  - first:
+      213: -3260242168932703683
+    second: Jump_Character_94
+  - first:
+      213: -2435158526787278044
+    second: Jump_Character_95
+  - first:
+      213: 160988653151621231
+    second: Jump_Character_96
+  - first:
+      213: -8310933839367226920
+    second: Jump_Character_97
+  - first:
+      213: -6071757521567230589
+    second: Jump_Character_98
+  - first:
+      213: 1551233450959721949
+    second: Jump_Character_99
+  - first:
+      213: -5641260553234330810
+    second: Jump_Character_100
+  - first:
+      213: 2378949371192895986
+    second: Jump_Character_101
+  - first:
+      213: -7438101154266264081
+    second: Jump_Character_102
+  - first:
+      213: -1786797959880221471
+    second: Jump_Character_103
+  - first:
+      213: 7311485115048447914
+    second: Jump_Character_104
+  - first:
+      213: 7680317322561049571
+    second: Jump_Character_105
+  - first:
+      213: 3702619560025191007
+    second: Jump_Character_106
+  - first:
+      213: 612837241975186071
+    second: Jump_Character_107
+  - first:
+      213: 8705290038969656070
+    second: Jump_Character_108
+  - first:
+      213: -1138526114074816799
+    second: Jump_Character_109
+  - first:
+      213: -8010452283965360768
+    second: Jump_Character_110
+  - first:
+      213: -8068295357467239831
+    second: Jump_Character_111
+  - first:
+      213: -2588785472063023932
+    second: Jump_Character_112
+  - first:
+      213: 7642426638814071528
+    second: Jump_Character_113
+  - first:
+      213: -4392858454100448546
+    second: Jump_Character_114
+  - first:
+      213: 3576650724369069310
+    second: Jump_Character_115
+  - first:
+      213: 2324239176473537228
+    second: Jump_Character_116
+  - first:
+      213: -6663283413909839376
+    second: Jump_Character_117
+  - first:
+      213: -332611825044716749
+    second: Jump_Character_118
+  - first:
+      213: 7609716506178168949
+    second: Jump_Character_119
+  - first:
+      213: 9142018348230383841
+    second: Jump_Character_120
+  - first:
+      213: 2825854264633350179
+    second: Jump_Character_121
+  - first:
+      213: -7221728552777459100
+    second: Jump_Character_122
+  - first:
+      213: 5025464952977662063
+    second: Jump_Character_123
+  - first:
+      213: -1949044431767765318
+    second: Jump_Character_124
+  - first:
+      213: 3655933103772811787
+    second: Jump_Character_125
+  - first:
+      213: 3866266514309751490
+    second: Jump_Character_126
+  - first:
+      213: -6990060534032780766
+    second: Jump_Character_127
+  - first:
+      213: 3073899926716051449
+    second: Jump_Character_128
+  - first:
+      213: 6047856728461118824
+    second: Jump_Character_129
+  - first:
+      213: -5287531892323243966
+    second: Jump_Character_130
+  - first:
+      213: 4037068135605309479
+    second: Jump_Character_131
+  - first:
+      213: 46176834056580330
+    second: Jump_Character_132
+  - first:
+      213: 1004424829510543666
+    second: Jump_Character_133
+  - first:
+      213: 6568026727434651561
+    second: Jump_Character_134
+  - first:
+      213: -3688684045991498377
+    second: Jump_Character_135
+  - first:
+      213: -8281123609924760855
+    second: Jump_Character_136
+  - first:
+      213: 8887019697248528185
+    second: Jump_Character_137
+  - first:
+      213: -2485351063439994450
+    second: Jump_Character_138
+  - first:
+      213: -2356890623054787546
+    second: Jump_Character_139
+  - first:
+      213: 8034743959206311043
+    second: Jump_Character_140
+  - first:
+      213: 3862940178730786433
+    second: Jump_Character_141
+  - first:
+      213: 2394560127283666858
+    second: Jump_Character_142
+  - first:
+      213: 4177009616519505800
+    second: Jump_Character_143
+  - first:
+      213: -7099616056582653828
+    second: Jump_Character_144
+  - first:
+      213: 1665124102616486458
+    second: Jump_Character_145
+  - first:
+      213: -4348101479868860839
+    second: Jump_Character_146
+  - first:
+      213: 887284404637952438
+    second: Jump_Character_147
+  - first:
+      213: 1526675546241151450
+    second: Jump_Character_148
+  - first:
+      213: 987830459911403958
+    second: Jump_Character_149
+  - first:
+      213: 6078640092208965119
+    second: Jump_Character_150
+  - first:
+      213: 608591736562165077
+    second: Jump_Character_151
+  - first:
+      213: -7980372006043148774
+    second: Jump_Character_152
+  - first:
+      213: 386341120218573389
+    second: Jump_Character_153
+  - first:
+      213: -1590940146709053096
+    second: Jump_Character_154
+  - first:
+      213: -4463986737407473582
+    second: Jump_Character_155
+  - first:
+      213: 8111887296982372587
+    second: Jump_Character_156
+  - first:
+      213: -3763514027995840948
+    second: Jump_Character_157
+  - first:
+      213: 2964608083608793558
+    second: Jump_Character_158
+  - first:
+      213: 1607787997882873420
+    second: Jump_Character_159
+  - first:
+      213: 3851732811302768244
+    second: Jump_Character_160
+  - first:
+      213: -5629936828002780037
+    second: Jump_Character_161
+  - first:
+      213: 388851052765619929
+    second: Jump_Character_162
+  - first:
+      213: -7385213114643128540
+    second: Jump_Character_163
+  - first:
+      213: -976992965895607824
+    second: Jump_Character_164
+  - first:
+      213: 9180881058822264444
+    second: Jump_Character_165
+  - first:
+      213: -4279547729657984645
+    second: Jump_Character_166
+  - first:
+      213: -5351649135986922227
+    second: Jump_Character_167
+  - first:
+      213: -6970379034874604358
+    second: Jump_Character_168
+  - first:
+      213: 1790834786500265565
+    second: Jump_Character_169
+  - first:
+      213: -6244335926333793917
+    second: Jump_Character_170
+  - first:
+      213: -2477988273532059231
+    second: Jump_Character_171
+  - first:
+      213: -4959653115000450410
+    second: Jump_Character_172
+  - first:
+      213: -5700973377564109907
+    second: Jump_Character_173
+  - first:
+      213: -4890975162128243722
+    second: Jump_Character_174
+  - first:
+      213: 3694008018669010500
+    second: Jump_Character_175
+  - first:
+      213: -2942119440177714265
+    second: Jump_Character_176
+  - first:
+      213: -2460232241592739183
+    second: Jump_Character_177
+  - first:
+      213: 1900851336646341209
+    second: Jump_Character_178
+  - first:
+      213: -2976466606320458525
+    second: Jump_Character_179
+  - first:
+      213: 8075099128315723923
+    second: Jump_Character_180
+  - first:
+      213: 7942713720500698082
+    second: Jump_Character_181
+  - first:
+      213: -8786231020141549954
+    second: Jump_Character_182
+  - first:
+      213: -615554452998963810
+    second: Jump_Character_183
+  - first:
+      213: 3866425940905081904
+    second: Jump_Character_184
+  - first:
+      213: 8114552614422107806
+    second: Jump_Character_185
+  - first:
+      213: -5852424640175088807
+    second: Jump_Character_186
+  - first:
+      213: -8518487610750781799
+    second: Jump_Character_187
+  - first:
+      213: -954835226690065248
+    second: Jump_Character_188
+  - first:
+      213: 2165055700688002588
+    second: Jump_Character_189
+  - first:
+      213: 419398198537297285
+    second: Jump_Character_190
+  - first:
+      213: 1603404042791865782
+    second: Jump_Character_191
+  - first:
+      213: 4812106365066716663
+    second: Jump_Character_192
+  - first:
+      213: 5178580938957154046
+    second: Jump_Character_193
+  - first:
+      213: -3562600910633312319
+    second: Jump_Character_194
+  - first:
+      213: 2778811640667008822
+    second: Jump_Character_195
+  - first:
+      213: 2381072633190638484
+    second: Jump_Character_196
+  - first:
+      213: -3847971735889448283
+    second: Jump_Character_197
+  - first:
+      213: -2493323200078313795
+    second: Jump_Character_198
+  - first:
+      213: 5391682247873095450
+    second: Jump_Character_199
+  - first:
+      213: -601982928845797735
+    second: Jump_Character_200
+  - first:
+      213: 2532127625143877602
+    second: Jump_Character_201
+  - first:
+      213: 46595457332001801
+    second: Jump_Character_202
+  - first:
+      213: 4572754266651305102
+    second: Jump_Character_203
+  - first:
+      213: -8938238780629147573
+    second: Jump_Character_204
+  - first:
+      213: 6523647145573296059
+    second: Jump_Character_205
+  - first:
+      213: -8622111944123308811
+    second: Jump_Character_206
+  - first:
+      213: 4187831430025960509
+    second: Jump_Character_207
+  - first:
+      213: -2179344717392703486
+    second: Jump_Character_208
+  - first:
+      213: 2090805734904438331
+    second: Jump_Character_209
+  - first:
+      213: -2054804210939358458
+    second: Jump_Character_210
+  - first:
+      213: 1494420399286804828
+    second: Jump_Character_211
+  - first:
+      213: 7626893014096212980
+    second: Jump_Character_212
+  - first:
+      213: -3012190676711459935
+    second: Jump_Character_213
+  - first:
+      213: 1331110771389375786
+    second: Jump_Character_214
+  - first:
+      213: 2240488524537587287
+    second: Jump_Character_215
+  - first:
+      213: 1240319784201067686
+    second: Jump_Character_216
+  - first:
+      213: -1592212078974344310
+    second: Jump_Character_217
+  - first:
+      213: -1261440766311925263
+    second: Jump_Character_218
+  - first:
+      213: -7953859495431467265
+    second: Jump_Character_219
+  - first:
+      213: 7906936402827796571
+    second: Jump_Character_220
+  - first:
+      213: 8644253450059676856
+    second: Jump_Character_221
+  - first:
+      213: 6376470290718520934
+    second: Jump_Character_222
+  - first:
+      213: 5528660810547891160
+    second: Jump_Character_223
+  - first:
+      213: 4406272178694254200
+    second: Jump_Character_224
+  - first:
+      213: 6055806886152147760
+    second: Jump_Character_225
+  - first:
+      213: 6518733413492827467
+    second: Jump_Character_226
+  - first:
+      213: -7212921317898353377
+    second: Jump_Character_227
+  - first:
+      213: -3616914733562267816
+    second: Jump_Character_228
+  - first:
+      213: -8169379892024638847
+    second: Jump_Character_229
+  - first:
+      213: -6385890280093484055
+    second: Jump_Character_230
+  - first:
+      213: -4708870296263779781
+    second: Jump_Character_231
+  - first:
+      213: -5092574189556913475
+    second: Jump_Character_232
+  - first:
+      213: 4898321041129064888
+    second: Jump_Character_233
+  - first:
+      213: 4820173688153249233
+    second: Jump_Character_234
+  - first:
+      213: 3505256187490920265
+    second: Jump_Character_235
+  - first:
+      213: -9106809011031774335
+    second: Jump_Character_236
+  - first:
+      213: -3234246595737957614
+    second: Jump_Character_237
+  - first:
+      213: 1599722167137844950
+    second: Jump_Character_238
+  - first:
+      213: 640581015720276854
+    second: Jump_Character_239
+  - first:
+      213: -7220054712594596961
+    second: Jump_Character_240
+  - first:
+      213: -8068214916837936547
+    second: Jump_Character_241
+  - first:
+      213: 2992129558887020918
+    second: Jump_Character_242
+  - first:
+      213: 4910307542921841967
+    second: Jump_Character_243
+  - first:
+      213: -1948531322764923146
+    second: Jump_Character_244
+  - first:
+      213: 5540287893759308279
+    second: Jump_Character_245
+  - first:
+      213: 4221424480100956811
+    second: Jump_Character_246
+  - first:
+      213: -380434315046794521
+    second: Jump_Character_247
+  - first:
+      213: 874620085293326685
+    second: Jump_Character_248
+  - first:
+      213: -5584948747551648661
+    second: Jump_Character_249
+  - first:
+      213: -9102578724156996143
+    second: Jump_Character_250
+  - first:
+      213: 967673954234933043
+    second: Jump_Character_251
+  - first:
+      213: 532327518278989496
+    second: Jump_Character_252
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Jump_Character_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 958
+        width: 119
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7de2a4481d8e24d0800000000000000
+      internalID: -3157431153369879169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_1
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 958
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22d5d01e3e3f2620800000000000000
+      internalID: 2751486333638005295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_2
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 907
+        width: 55
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926c8124741535fd0800000000000000
+      internalID: -2354448813691189719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_3
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 959
+        width: 92
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64947e2dda3676eb0800000000000000
+      internalID: -4726699685683181242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_4
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 934
+        width: 63
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c19538dd4a297e0800000000000000
+      internalID: -1760163233050059692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_5
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 979
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f4c79758a2b7c70800000000000000
+      internalID: 8969809835595681672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_6
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 926
+        width: 61
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05dd529a117db9b0800000000000000
+      internalID: -5062766047155858166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_7
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 979
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d54ed5e71051690800000000000000
+      internalID: -7632192351256683116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_8
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 979
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34bc57461c7d3a080800000000000000
+      internalID: -9177254390036837565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_9
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 963
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7103c8c253d577f00800000000000000
+      internalID: 1114461915759521815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_10
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 963
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb1192f30e7a5c30800000000000000
+      internalID: 4348926945599232996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_11
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 971
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93bcf2e3a3ef01d50800000000000000
+      internalID: 6706139371259546425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_12
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 975
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f749d86b55fb56f50800000000000000
+      internalID: 6874110781106787455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_13
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 971
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7222d2b8c2182700800000000000000
+      internalID: 515682810536796799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_14
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 971
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23da88d27b80b2d30800000000000000
+      internalID: 4407626243148131634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_15
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 976
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c078962677748b3d0800000000000000
+      internalID: -3190721757914233076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_16
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 966
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95f2db61ee9f5ff0800000000000000
+      internalID: -45142780236597859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_17
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 966
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ea727794682d540800000000000000
+      internalID: 5031231383816089089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_18
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 949
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef925bc080c3cdc30800000000000000
+      internalID: 4385446142422624766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_19
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 949
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab8eda27ecb9de70800000000000000
+      internalID: 9140544619767827366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_20
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 920
+        width: 60
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b565c25789fa51880800000000000000
+      internalID: -8640807240704698789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_21
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 949
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131f41ee5b25e0090800000000000000
+      internalID: -8066418941237071567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_22
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 968
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f261acbd0ea53dfa0800000000000000
+      internalID: -5777173975179586001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_23
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 958
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5de72a784af34a0800000000000000
+      internalID: -6611384825502837303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_24
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 893
+        width: 138
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f958af0d9c19440800000000000000
+      internalID: 4940952165595586393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_25
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 906
+        width: 90
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849e8d7305a159980800000000000000
+      internalID: -8532884987146868408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_26
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 945
+        width: 55
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea912c86bcbc48760800000000000000
+      internalID: 7459310957328734638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_27
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 894
+        width: 60
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb16870df964f9a0800000000000000
+      internalID: -6200214251508458512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_28
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 945
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0255438b303250b0800000000000000
+      internalID: -5741473542780399090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_29
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 894
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c270f0860d84a20800000000000000
+      internalID: 3046914293263445047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_30
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 920
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442f9591362b01d00800000000000000
+      internalID: 941448460817265220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_31
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 942
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a54ac62c744eab0800000000000000
+      internalID: -4979776387592988138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_32
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 942
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08538b72904ee4be0800000000000000
+      internalID: -1491003698640833152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_33
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 938
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b87531c03799260800000000000000
+      internalID: 7104836382854974319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_34
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 923
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae007a1b1850d370800000000000000
+      internalID: 8345266982948441766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_35
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 923
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e31ced75718540f0800000000000000
+      internalID: -1133357389590031391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_36
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 918
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd6e4b0e9a78e6b0800000000000000
+      internalID: -5266824944996684328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_37
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 934
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b8f68ee986ee240800000000000000
+      internalID: 4822907282674125675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_38
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 876
+        width: 65
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e715c176e4a0d470800000000000000
+      internalID: 8417409013213632487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_39
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 918
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8327519cbb3b2e0800000000000000
+      internalID: -2111137327984002902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_40
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 918
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d05823e8ff74a40800000000000000
+      internalID: 5352527668351143246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_41
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 918
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e0b6a4fbc07dbd0800000000000000
+      internalID: -2605599843683725715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_42
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 918
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b687346a4ceeb5340800000000000000
+      internalID: 4853735551792281707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_43
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 923
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3a03f1cfbad3070800000000000000
+      internalID: 8087809605170668478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_44
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 923
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1971843bc6779d020800000000000000
+      internalID: 2367054387907925905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_45
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 923
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9223855f8043205f0800000000000000
+      internalID: -792013371383205335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_46
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 923
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6d8dee3049880a0800000000000000
+      internalID: -6879085686195431719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_47
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 924
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cfafa3359bcdc8f0800000000000000
+      internalID: -518534540400021566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_48
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 924
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe58c6ee2d73f250800000000000000
+      internalID: 5977258770844638971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_49
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 924
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0af83fd124664cd0800000000000000
+      internalID: -2574260040353908210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_50
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 924
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99f237400e5bdfb0800000000000000
+      internalID: -4621997237278148194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_51
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 934
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298f53e72b13403f0800000000000000
+      internalID: -935568179894814574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_52
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 924
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d3d5b13b36908e0800000000000000
+      internalID: -1726739361210483427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_53
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 920
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45362db67b3535680800000000000000
+      internalID: -8767572002307153068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_54
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 911
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23c2fc0990866320800000000000000
+      internalID: 2550867633787552555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_55
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 893
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848643e3f36a725d0800000000000000
+      internalID: -3087316228982413240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_56
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 874
+        width: 119
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6549f18642f808300800000000000000
+      internalID: 252358965661242454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_57
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 876
+        width: 65
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0d77387a4269340800000000000000
+      internalID: 4870120348931575990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_58
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 875
+        width: 61
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef4b587fb4fa2bf0800000000000000
+      internalID: -348196917972611092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_59
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 900
+        width: 55
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6def6003b70527bc0800000000000000
+      internalID: -3786875846648201514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_60
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 875
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340b08898da9e8570800000000000000
+      internalID: 8470878204192665667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_61
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 869
+        width: 117
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 071ef9b39aa336f40800000000000000
+      internalID: 5720480450214879600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_62
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 900
+        width: 55
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781d7b780f0295870800000000000000
+      internalID: 8671998774919811463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_63
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 900
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e7949dc32f209c0800000000000000
+      internalID: -3962338378975183276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_64
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 899
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066784c78c16fe740800000000000000
+      internalID: 5183469209833207392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_65
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 899
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb5298466af7bf40800000000000000
+      internalID: 5744335166945516477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_66
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 899
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d51dc836a0dcd6d0800000000000000
+      internalID: -2964265042380515885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_67
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 899
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f586e5e0d38d5090800000000000000
+      internalID: -8044128426180311560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_68
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 899
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793b88da73610ab00800000000000000
+      internalID: 837693959081341847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_69
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 899
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8026713124da99690800000000000000
+      internalID: -7594848797283884536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_70
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 899
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c6d12729911a510800000000000000
+      internalID: 1558555062817352848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_71
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 893
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b848c7732df48c490800000000000000
+      internalID: -7725837396461452149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_72
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 888
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d11b740dc409850800000000000000
+      internalID: 6381685129423691096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_73
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 888
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a3b1b39e5b58780800000000000000
+      internalID: -8681332693363115473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_74
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 709
+        width: 158
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d80211297d543680800000000000000
+      internalID: -8776286999010998062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_75
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 876
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae07dd4b748b86cc0800000000000000
+      internalID: -3717518874277744406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_76
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 769
+        width: 104
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe151135853b3ee0800000000000000
+      internalID: -1280370822886383883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_77
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 848
+        width: 59
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd99fc67604e8d50800000000000000
+      internalID: 6741396505174318516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_78
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 848
+        width: 60
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94fa52b60b085cc0800000000000000
+      internalID: -3722212968631700321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_79
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 881
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db36511a3a00bd960800000000000000
+      internalID: 7627691096664269757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_80
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 848
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc41b85ca61e7710800000000000000
+      internalID: 1692815439416085753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_81
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 873
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13220d7668d6b8320800000000000000
+      internalID: 2561261237124997681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_82
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 873
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3a6ed27b8e63f30800000000000000
+      internalID: 4555083946578584548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_83
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 866
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733830cfdb8713d80800000000000000
+      internalID: -8272698283130649801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_84
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 877
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6624990b607cf9ed0800000000000000
+      internalID: -2404984844445990298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_85
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 870
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061bb4b08895b7480800000000000000
+      internalID: -8900421797727719072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_86
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 741
+        width: 131
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1244b1bfe967057f0800000000000000
+      internalID: -625869923014720479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_87
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 825
+        width: 62
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c1a2cc24f410660800000000000000
+      internalID: 7350243215157107792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_88
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 769
+        width: 47
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f8978ca041ed9c0800000000000000
+      internalID: -3900658190710632679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_89
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 756
+        width: 39
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e638670fec8a65ae0800000000000000
+      internalID: -1560874614086270098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_90
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 756
+        width: 39
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2875e4a19eebaa230800000000000000
+      internalID: 3650940356315207554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_91
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 837
+        width: 119
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571dd96dfb777e4f0800000000000000
+      internalID: -799538743011847819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_92
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 841
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf209f77dfa44e30800000000000000
+      internalID: 4486904468860841910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_93
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 841
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b09a5d2c7b4182f0800000000000000
+      internalID: -972413047826378576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_94
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 841
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d326407550b41c2d0800000000000000
+      internalID: -3260242168932703683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_95
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 850
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ba41fc834943ed0800000000000000
+      internalID: -2435158526787278044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_96
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 829
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6098fbb352fb3200800000000000000
+      internalID: 160988653151621231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_97
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 850
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d93eb0d4b1a9ac80800000000000000
+      internalID: -8310933839367226920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_98
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 777
+        width: 19
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385dda424b8ccbba0800000000000000
+      internalID: -6071757521567230589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_99
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 798
+        width: 119
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd55828da96178510800000000000000
+      internalID: 1551233450959721949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_100
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 788
+        width: 51
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b4b0f5a6736b1b0800000000000000
+      internalID: -5641260553234330810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_101
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 788
+        width: 51
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9679059d9b30120800000000000000
+      internalID: 2378949371192895986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_102
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 821
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed4980b86e86c890800000000000000
+      internalID: -7438101154266264081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_103
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 817
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec52fbe8b40437e0800000000000000
+      internalID: -1786797959880221471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_104
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 817
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aafc40769fc977560800000000000000
+      internalID: 7311485115048447914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_105
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 815
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3d78da9e7f59a60800000000000000
+      internalID: 7680317322561049571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_106
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 810
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52f6bd5fd8526330800000000000000
+      internalID: 3702619560025191007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_107
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 810
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 792af01893c318800800000000000000
+      internalID: 612837241975186071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_108
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 804
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6036887fa276fc870800000000000000
+      internalID: 8705290038969656070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_109
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 829
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee801b08842330f0800000000000000
+      internalID: -1138526114074816799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_110
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 759
+        width: 119
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0853704c61825d090800000000000000
+      internalID: -8010452283965360768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_111
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 788
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a5b3bbe18a70090800000000000000
+      internalID: -8068295357467239831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_112
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 784
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4ddf14459c21cd0800000000000000
+      internalID: -2588785472063023932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_113
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 784
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eace74698a5f0a60800000000000000
+      internalID: 7642426638814071528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_114
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 786
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda65c6a28e6903c0800000000000000
+      internalID: -4392858454100448546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_115
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 781
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef479a742e0d2a130800000000000000
+      internalID: 3576650724369069310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_116
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 790
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca60c6773b514020800000000000000
+      internalID: 2324239176473537228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_117
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 772
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1e624e9034783a0800000000000000
+      internalID: -6663283413909839376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_118
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 779
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3338d10be43526bf0800000000000000
+      internalID: -332611825044716749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_119
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 741
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5782d2828d42b9960800000000000000
+      internalID: 7609716506178168949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_120
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 741
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e810605049fede70800000000000000
+      internalID: 9142018348230383841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_121
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 646
+        width: 140
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3285e7e4b73773720800000000000000
+      internalID: 2825854264633350179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_122
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 756
+        width: 52
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a5763c42447cb90800000000000000
+      internalID: -7221728552777459100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_123
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 654
+        width: 123
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60a869afb90eb540800000000000000
+      internalID: 5025464952977662063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_124
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 734
+        width: 50
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe77017a6a93f4e0800000000000000
+      internalID: -1949044431767765318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_125
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 745
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0248f4b9cb7cb230800000000000000
+      internalID: 3655933103772811787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_126
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 757
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2ab6019ecb7a530800000000000000
+      internalID: 3866266514309751490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_127
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 757
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222bf7eaaf05efe90800000000000000
+      internalID: -6990060534032780766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_128
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 757
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff620772bfa8aa20800000000000000
+      internalID: 3073899926716051449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_129
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 758
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d8160d6ad4ee350800000000000000
+      internalID: 6047856728461118824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_130
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 731
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248268b22c9ee96b0800000000000000
+      internalID: -5287531892323243966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_131
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 752
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7209dcc741c860830800000000000000
+      internalID: 4037068135605309479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_132
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 748
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec6bcef59d04a000800000000000000
+      internalID: 46176834056580330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_133
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 754
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239ee8e8f0f60fd00800000000000000
+      internalID: 1004424829510543666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_134
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 709
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7830c7281562b50800000000000000
+      internalID: 6568026727434651561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_135
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 634
+        width: 142
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77da60657692fccc0800000000000000
+      internalID: -3688684045991498377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_136
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 654
+        width: 136
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea8559b3f9831d80800000000000000
+      internalID: -8281123609924760855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_137
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 652
+        width: 36
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937e5664459055b70800000000000000
+      internalID: 8887019697248528185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_138
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 706
+        width: 59
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea115813062428dd0800000000000000
+      internalID: -2485351063439994450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_139
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 739
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62cce563774aa4fd0800000000000000
+      internalID: -2356890623054787546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_140
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 707
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38435bd9f05218f60800000000000000
+      internalID: 8034743959206311043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_141
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 723
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e15d530abeb9530800000000000000
+      internalID: 3862940178730786433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_142
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 723
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf9e04bfbf2b3120800000000000000
+      internalID: 2394560127283666858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_143
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 729
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88729009d18b7f930800000000000000
+      internalID: 4177009616519505800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_144
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 448
+        width: 137
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c783bb9dfc8197d90800000000000000
+      internalID: -7099616056582653828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_145
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 626
+        width: 55
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3295639c85bb1710800000000000000
+      internalID: 1665124102616486458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_146
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 652
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956f015cdb078a3c0800000000000000
+      internalID: -4348101479868860839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_147
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 646
+        width: 51
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b960390774405c00800000000000000
+      internalID: 887284404637952438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_148
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 679
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1baf41257df2510800000000000000
+      internalID: 1526675546241151450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_149
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 700
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9745dc19a75bd00800000000000000
+      internalID: 987830459911403958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_150
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 695
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5209535faab5450800000000000000
+      internalID: 6078640092208965119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_151
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 696
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555a60fb5f6227800800000000000000
+      internalID: 608591736562165077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_152
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 704
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e935c31f5004190800000000000000
+      internalID: -7980372006043148774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_153
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 676
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a21c0b33f8c5500800000000000000
+      internalID: 386341120218573389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_154
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 646
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851cf70ad58dbe9e0800000000000000
+      internalID: -1590940146709053096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_155
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 668
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258c5caa6bbbc02c0800000000000000
+      internalID: -4463986737407473582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_156
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 666
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be053aa9486339070800000000000000
+      internalID: 8111887296982372587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_157
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 671
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ebb167eef45cbc0800000000000000
+      internalID: -3763514027995840948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_158
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 651
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1f0c94857642920800000000000000
+      internalID: 2964608083608793558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_159
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 648
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46f1f76aa2005610800000000000000
+      internalID: 1607787997882873420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_160
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 634
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e0b63a59a147530800000000000000
+      internalID: 3851732811302768244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_161
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 539
+        width: 144
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c310b98427ed1b0800000000000000
+      internalID: -5629936828002780037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_162
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 553
+        width: 144
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6a1a6e8f9756500800000000000000
+      internalID: 388851052765619929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_163
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 562
+        width: 43
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fd32ffcc3728990800000000000000
+      internalID: -7385213114643128540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_164
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 612
+        width: 91
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9acb7e2160172f0800000000000000
+      internalID: -976992965895607824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_165
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 610
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76963c3eaa096f70800000000000000
+      internalID: 9180881058822264444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_166
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 626
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79086e830efb94c0800000000000000
+      internalID: -4279547729657984645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_167
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 637
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d29fe077f1bb5b0800000000000000
+      internalID: -5351649135986922227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_168
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 645
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4187cc23d344f90800000000000000
+      internalID: -6970379034874604358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_169
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 624
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56c2c400c25ad810800000000000000
+      internalID: 1790834786500265565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_170
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 627
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3891aa41f89a759a0800000000000000
+      internalID: -6244335926333793917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_171
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 620
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1c98e4bca6c9dd0800000000000000
+      internalID: -2477988273532059231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_172
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 626
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6921d3fe4c5cb2bb0800000000000000
+      internalID: -4959653115000450410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_173
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 497
+        width: 158
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3155c0be212e0b0800000000000000
+      internalID: -5700973377564109907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_174
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 634
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f36618e004cf1cb0800000000000000
+      internalID: -4890975162128243722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_175
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 604
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ef536a8b0c34330800000000000000
+      internalID: 3694008018669010500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_176
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 448
+        width: 89
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7abaf6905fd7b27d0800000000000000
+      internalID: -2942119440177714265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_177
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 562
+        width: 87
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ad6e6afcf7bddd0800000000000000
+      internalID: -2460232241592739183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_178
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 573
+        width: 59
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952b1a3383e216a10800000000000000
+      internalID: 1900851336646341209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_179
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 573
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4e47c346771b6d0800000000000000
+      internalID: -2976466606320458525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_180
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 599
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390435d9fd3801070800000000000000
+      internalID: 8075099128315723923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_181
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 580
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ebb017eb003a3e60800000000000000
+      internalID: 7942713720500698082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_182
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 595
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76e1f94079011680800000000000000
+      internalID: -8786231020141549954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_183
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 595
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d36118c7c1577f0800000000000000
+      internalID: -615554452998963810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_184
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 592
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03cb00678ed48a530800000000000000
+      internalID: 3866425940905081904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_185
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 525
+        width: 80
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96d8dd2c9eac9070800000000000000
+      internalID: 8114552614422107806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_186
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 525
+        width: 18
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95bde971cc208cea0800000000000000
+      internalID: -5852424640175088807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_187
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 571
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99632a1a6a048c980800000000000000
+      internalID: -8518487610750781799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_188
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 541
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aceb169b6ebfb2f0800000000000000
+      internalID: -954835226690065248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_189
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 566
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e517650b2db0e10800000000000000
+      internalID: 2165055700688002588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_190
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 564
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d1143807002d500800000000000000
+      internalID: 419398198537297285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_191
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 432
+        width: 100
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdc8025b7f604610800000000000000
+      internalID: 1603404042791865782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_192
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 434
+        width: 49
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5a23f4e3908c240800000000000000
+      internalID: 4812106365066716663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_193
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 540
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6662b3de30ed740800000000000000
+      internalID: 5178580938957154046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_194
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 540
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cfd735e8591f8ec0800000000000000
+      internalID: -3562600910633312319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_195
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 517
+        width: 93
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f6da3e672509620800000000000000
+      internalID: 2778811640667008822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_196
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 513
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4936bb5c1f44b0120800000000000000
+      internalID: 2381072633190638484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_197
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 538
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2f098f712499ac0800000000000000
+      internalID: -3847971735889448283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_198
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 536
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6871d72cfe56dd0800000000000000
+      internalID: -2493323200078313795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_199
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 425
+        width: 151
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a176146207a13da40800000000000000
+      internalID: 5391682247873095450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_200
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 476
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9960c4537b355a7f0800000000000000
+      internalID: -601982928845797735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_201
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 476
+        width: 48
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef77a6c8ace32320800000000000000
+      internalID: 2532127625143877602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_202
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 485
+        width: 88
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cbb62525a85a000800000000000000
+      internalID: 46595457332001801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_203
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 485
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8427ec27cfa57f30800000000000000
+      internalID: 4572754266651305102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_204
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 507
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40aaf29f2ff4f380800000000000000
+      internalID: -8938238780629147573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_205
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 479
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb723efd386a88a50800000000000000
+      internalID: 6523647145573296059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_206
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 506
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4a0e46eda185880800000000000000
+      internalID: -8622111944123308811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_207
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 360
+        width: 158
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3cd9ed5f7a2e1a30800000000000000
+      internalID: 4187831430025960509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_208
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 430
+        width: 93
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2001fa4b68961c1e0800000000000000
+      internalID: -2179344717392703486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_209
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 449
+        width: 93
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e14530db8040d10800000000000000
+      internalID: 2090805734904438331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_210
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 449
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6039bfbf47edb73e0800000000000000
+      internalID: -2054804210939358458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_211
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 442
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5166947f6f3db410800000000000000
+      internalID: 1494420399286804828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_212
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 474
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3fc1d89ca28d960800000000000000
+      internalID: 7626893014096212980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_213
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 442
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3bedee98c8236d0800000000000000
+      internalID: -3012190676711459935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_214
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 258
+        width: 226
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a252c5da13e097210800000000000000
+      internalID: 1331110771389375786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_215
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 288
+        width: 158
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756e6644170d71f10800000000000000
+      internalID: 2240488524537587287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_216
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 315
+        width: 144
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac9131b540863110800000000000000
+      internalID: 1240319784201067686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_217
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 315
+        width: 32
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83e5a1dc8357e9e0800000000000000
+      internalID: -1592212078974344310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_218
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 374
+        width: 93
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9f7c27e467e7ee0800000000000000
+      internalID: -1261440766311925263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_219
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 418
+        width: 117
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe80752ee63e9190800000000000000
+      internalID: -7953859495431467265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_220
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 387
+        width: 18
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50e72004c41bbd60800000000000000
+      internalID: 7906936402827796571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_221
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 387
+        width: 18
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc704fa6be86f770800000000000000
+      internalID: 8644253450059676856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_222
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 424
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666fb1702f5cd7850800000000000000
+      internalID: 6376470290718520934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_223
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 407
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db845017bfb9bc40800000000000000
+      internalID: 5528660810547891160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_224
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 401
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ee1ca7339362d30800000000000000
+      internalID: 4406272178694254200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_225
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 384
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0339675274c8a0450800000000000000
+      internalID: 6055806886152147760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_226
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 387
+        width: 117
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45a5b87081377a50800000000000000
+      internalID: 6518733413492827467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_227
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 390
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1583dde64e86eb90800000000000000
+      internalID: -7212921317898353377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_228
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 360
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857f42b86332ecdc0800000000000000
+      internalID: -3616914733562267816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_229
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 288
+        width: 96
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18207ac754880ae80800000000000000
+      internalID: -8169379892024638847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_230
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 356
+        width: 117
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb7868cf92c067a0800000000000000
+      internalID: -6385890280093484055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_231
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 356
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a1fc90a6bb6aeb0800000000000000
+      internalID: -4708870296263779781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_232
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 373
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba232791ca8359b0800000000000000
+      internalID: -5092574189556913475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_233
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 356
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9c154d8055af340800000000000000
+      internalID: 4898321041129064888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_234
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 236
+        width: 160
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d51f065e62b4e240800000000000000
+      internalID: 4820173688153249233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_235
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 288
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947e22e4eeb25a030800000000000000
+      internalID: 3505256187490920265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_236
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 140
+        width: 149
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18bef14547d1e9180800000000000000
+      internalID: -9106809011031774335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_237
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 305
+        width: 104
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21bc5016bd5ad13d0800000000000000
+      internalID: -3234246595737957614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_238
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 288
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6deb197d5da533610800000000000000
+      internalID: 1599722167137844950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_239
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 164
+        width: 143
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673bdd33a0dc3e800800000000000000
+      internalID: 640581015720276854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_240
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 305
+        width: 59
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9bf9ec0e763dcb90800000000000000
+      internalID: -7220054712594596961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_241
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 234
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52fd56c741f70090800000000000000
+      internalID: -8068214916837936547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_242
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 1
+        width: 165
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67938671bfd268920800000000000000
+      internalID: 2992129558887020918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_243
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 149
+        width: 159
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d07c1c1bae42440800000000000000
+      internalID: 4910307542921841967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_244
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 117
+        width: 116
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6feefd0f51d65f4e0800000000000000
+      internalID: -1948531322764923146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_245
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 148
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1bbe45c7e03ec40800000000000000
+      internalID: 5540287893759308279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_246
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 1
+        width: 127
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a3e86d233859a30800000000000000
+      internalID: 4221424480100956811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_247
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 117
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea444f810d68baf0800000000000000
+      internalID: -380434315046794521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_248
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1
+        width: 200
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51a4596556432c00800000000000000
+      internalID: 874620085293326685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_249
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 117
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64db6554b64e72b0800000000000000
+      internalID: -5584948747551648661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_250
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 117
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5089eb0e42da180800000000000000
+      internalID: -9102578724156996143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_251
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1
+        width: 91
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f129c955edd6d00800000000000000
+      internalID: 967673954234933043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Character_252
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 1
+        width: 91
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b63f27be05336700800000000000000
+      internalID: 532327518278989496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Jump_Character_0: -3157431153369879169
+      Jump_Character_1: 2751486333638005295
+      Jump_Character_10: 4348926945599232996
+      Jump_Character_100: -5641260553234330810
+      Jump_Character_101: 2378949371192895986
+      Jump_Character_102: -7438101154266264081
+      Jump_Character_103: -1786797959880221471
+      Jump_Character_104: 7311485115048447914
+      Jump_Character_105: 7680317322561049571
+      Jump_Character_106: 3702619560025191007
+      Jump_Character_107: 612837241975186071
+      Jump_Character_108: 8705290038969656070
+      Jump_Character_109: -1138526114074816799
+      Jump_Character_11: 6706139371259546425
+      Jump_Character_110: -8010452283965360768
+      Jump_Character_111: -8068295357467239831
+      Jump_Character_112: -2588785472063023932
+      Jump_Character_113: 7642426638814071528
+      Jump_Character_114: -4392858454100448546
+      Jump_Character_115: 3576650724369069310
+      Jump_Character_116: 2324239176473537228
+      Jump_Character_117: -6663283413909839376
+      Jump_Character_118: -332611825044716749
+      Jump_Character_119: 7609716506178168949
+      Jump_Character_12: 6874110781106787455
+      Jump_Character_120: 9142018348230383841
+      Jump_Character_121: 2825854264633350179
+      Jump_Character_122: -7221728552777459100
+      Jump_Character_123: 5025464952977662063
+      Jump_Character_124: -1949044431767765318
+      Jump_Character_125: 3655933103772811787
+      Jump_Character_126: 3866266514309751490
+      Jump_Character_127: -6990060534032780766
+      Jump_Character_128: 3073899926716051449
+      Jump_Character_129: 6047856728461118824
+      Jump_Character_13: 515682810536796799
+      Jump_Character_130: -5287531892323243966
+      Jump_Character_131: 4037068135605309479
+      Jump_Character_132: 46176834056580330
+      Jump_Character_133: 1004424829510543666
+      Jump_Character_134: 6568026727434651561
+      Jump_Character_135: -3688684045991498377
+      Jump_Character_136: -8281123609924760855
+      Jump_Character_137: 8887019697248528185
+      Jump_Character_138: -2485351063439994450
+      Jump_Character_139: -2356890623054787546
+      Jump_Character_14: 4407626243148131634
+      Jump_Character_140: 8034743959206311043
+      Jump_Character_141: 3862940178730786433
+      Jump_Character_142: 2394560127283666858
+      Jump_Character_143: 4177009616519505800
+      Jump_Character_144: -7099616056582653828
+      Jump_Character_145: 1665124102616486458
+      Jump_Character_146: -4348101479868860839
+      Jump_Character_147: 887284404637952438
+      Jump_Character_148: 1526675546241151450
+      Jump_Character_149: 987830459911403958
+      Jump_Character_15: -3190721757914233076
+      Jump_Character_150: 6078640092208965119
+      Jump_Character_151: 608591736562165077
+      Jump_Character_152: -7980372006043148774
+      Jump_Character_153: 386341120218573389
+      Jump_Character_154: -1590940146709053096
+      Jump_Character_155: -4463986737407473582
+      Jump_Character_156: 8111887296982372587
+      Jump_Character_157: -3763514027995840948
+      Jump_Character_158: 2964608083608793558
+      Jump_Character_159: 1607787997882873420
+      Jump_Character_16: -45142780236597859
+      Jump_Character_160: 3851732811302768244
+      Jump_Character_161: -5629936828002780037
+      Jump_Character_162: 388851052765619929
+      Jump_Character_163: -7385213114643128540
+      Jump_Character_164: -976992965895607824
+      Jump_Character_165: 9180881058822264444
+      Jump_Character_166: -4279547729657984645
+      Jump_Character_167: -5351649135986922227
+      Jump_Character_168: -6970379034874604358
+      Jump_Character_169: 1790834786500265565
+      Jump_Character_17: 5031231383816089089
+      Jump_Character_170: -6244335926333793917
+      Jump_Character_171: -2477988273532059231
+      Jump_Character_172: -4959653115000450410
+      Jump_Character_173: -5700973377564109907
+      Jump_Character_174: -4890975162128243722
+      Jump_Character_175: 3694008018669010500
+      Jump_Character_176: -2942119440177714265
+      Jump_Character_177: -2460232241592739183
+      Jump_Character_178: 1900851336646341209
+      Jump_Character_179: -2976466606320458525
+      Jump_Character_18: 4385446142422624766
+      Jump_Character_180: 8075099128315723923
+      Jump_Character_181: 7942713720500698082
+      Jump_Character_182: -8786231020141549954
+      Jump_Character_183: -615554452998963810
+      Jump_Character_184: 3866425940905081904
+      Jump_Character_185: 8114552614422107806
+      Jump_Character_186: -5852424640175088807
+      Jump_Character_187: -8518487610750781799
+      Jump_Character_188: -954835226690065248
+      Jump_Character_189: 2165055700688002588
+      Jump_Character_19: 9140544619767827366
+      Jump_Character_190: 419398198537297285
+      Jump_Character_191: 1603404042791865782
+      Jump_Character_192: 4812106365066716663
+      Jump_Character_193: 5178580938957154046
+      Jump_Character_194: -3562600910633312319
+      Jump_Character_195: 2778811640667008822
+      Jump_Character_196: 2381072633190638484
+      Jump_Character_197: -3847971735889448283
+      Jump_Character_198: -2493323200078313795
+      Jump_Character_199: 5391682247873095450
+      Jump_Character_2: -2354448813691189719
+      Jump_Character_20: -8640807240704698789
+      Jump_Character_200: -601982928845797735
+      Jump_Character_201: 2532127625143877602
+      Jump_Character_202: 46595457332001801
+      Jump_Character_203: 4572754266651305102
+      Jump_Character_204: -8938238780629147573
+      Jump_Character_205: 6523647145573296059
+      Jump_Character_206: -8622111944123308811
+      Jump_Character_207: 4187831430025960509
+      Jump_Character_208: -2179344717392703486
+      Jump_Character_209: 2090805734904438331
+      Jump_Character_21: -8066418941237071567
+      Jump_Character_210: -2054804210939358458
+      Jump_Character_211: 1494420399286804828
+      Jump_Character_212: 7626893014096212980
+      Jump_Character_213: -3012190676711459935
+      Jump_Character_214: 1331110771389375786
+      Jump_Character_215: 2240488524537587287
+      Jump_Character_216: 1240319784201067686
+      Jump_Character_217: -1592212078974344310
+      Jump_Character_218: -1261440766311925263
+      Jump_Character_219: -7953859495431467265
+      Jump_Character_22: -5777173975179586001
+      Jump_Character_220: 7906936402827796571
+      Jump_Character_221: 8644253450059676856
+      Jump_Character_222: 6376470290718520934
+      Jump_Character_223: 5528660810547891160
+      Jump_Character_224: 4406272178694254200
+      Jump_Character_225: 6055806886152147760
+      Jump_Character_226: 6518733413492827467
+      Jump_Character_227: -7212921317898353377
+      Jump_Character_228: -3616914733562267816
+      Jump_Character_229: -8169379892024638847
+      Jump_Character_23: -6611384825502837303
+      Jump_Character_230: -6385890280093484055
+      Jump_Character_231: -4708870296263779781
+      Jump_Character_232: -5092574189556913475
+      Jump_Character_233: 4898321041129064888
+      Jump_Character_234: 4820173688153249233
+      Jump_Character_235: 3505256187490920265
+      Jump_Character_236: -9106809011031774335
+      Jump_Character_237: -3234246595737957614
+      Jump_Character_238: 1599722167137844950
+      Jump_Character_239: 640581015720276854
+      Jump_Character_24: 4940952165595586393
+      Jump_Character_240: -7220054712594596961
+      Jump_Character_241: -8068214916837936547
+      Jump_Character_242: 2992129558887020918
+      Jump_Character_243: 4910307542921841967
+      Jump_Character_244: -1948531322764923146
+      Jump_Character_245: 5540287893759308279
+      Jump_Character_246: 4221424480100956811
+      Jump_Character_247: -380434315046794521
+      Jump_Character_248: 874620085293326685
+      Jump_Character_249: -5584948747551648661
+      Jump_Character_25: -8532884987146868408
+      Jump_Character_250: -9102578724156996143
+      Jump_Character_251: 967673954234933043
+      Jump_Character_252: 532327518278989496
+      Jump_Character_26: 7459310957328734638
+      Jump_Character_27: -6200214251508458512
+      Jump_Character_28: -5741473542780399090
+      Jump_Character_29: 3046914293263445047
+      Jump_Character_3: -4726699685683181242
+      Jump_Character_30: 941448460817265220
+      Jump_Character_31: -4979776387592988138
+      Jump_Character_32: -1491003698640833152
+      Jump_Character_33: 7104836382854974319
+      Jump_Character_34: 8345266982948441766
+      Jump_Character_35: -1133357389590031391
+      Jump_Character_36: -5266824944996684328
+      Jump_Character_37: 4822907282674125675
+      Jump_Character_38: 8417409013213632487
+      Jump_Character_39: -2111137327984002902
+      Jump_Character_4: -1760163233050059692
+      Jump_Character_40: 5352527668351143246
+      Jump_Character_41: -2605599843683725715
+      Jump_Character_42: 4853735551792281707
+      Jump_Character_43: 8087809605170668478
+      Jump_Character_44: 2367054387907925905
+      Jump_Character_45: -792013371383205335
+      Jump_Character_46: -6879085686195431719
+      Jump_Character_47: -518534540400021566
+      Jump_Character_48: 5977258770844638971
+      Jump_Character_49: -2574260040353908210
+      Jump_Character_5: 8969809835595681672
+      Jump_Character_50: -4621997237278148194
+      Jump_Character_51: -935568179894814574
+      Jump_Character_52: -1726739361210483427
+      Jump_Character_53: -8767572002307153068
+      Jump_Character_54: 2550867633787552555
+      Jump_Character_55: -3087316228982413240
+      Jump_Character_56: 252358965661242454
+      Jump_Character_57: 4870120348931575990
+      Jump_Character_58: -348196917972611092
+      Jump_Character_59: -3786875846648201514
+      Jump_Character_6: -5062766047155858166
+      Jump_Character_60: 8470878204192665667
+      Jump_Character_61: 5720480450214879600
+      Jump_Character_62: 8671998774919811463
+      Jump_Character_63: -3962338378975183276
+      Jump_Character_64: 5183469209833207392
+      Jump_Character_65: 5744335166945516477
+      Jump_Character_66: -2964265042380515885
+      Jump_Character_67: -8044128426180311560
+      Jump_Character_68: 837693959081341847
+      Jump_Character_69: -7594848797283884536
+      Jump_Character_7: -7632192351256683116
+      Jump_Character_70: 1558555062817352848
+      Jump_Character_71: -7725837396461452149
+      Jump_Character_72: 6381685129423691096
+      Jump_Character_73: -8681332693363115473
+      Jump_Character_74: -8776286999010998062
+      Jump_Character_75: -3717518874277744406
+      Jump_Character_76: -1280370822886383883
+      Jump_Character_77: 6741396505174318516
+      Jump_Character_78: -3722212968631700321
+      Jump_Character_79: 7627691096664269757
+      Jump_Character_8: -9177254390036837565
+      Jump_Character_80: 1692815439416085753
+      Jump_Character_81: 2561261237124997681
+      Jump_Character_82: 4555083946578584548
+      Jump_Character_83: -8272698283130649801
+      Jump_Character_84: -2404984844445990298
+      Jump_Character_85: -8900421797727719072
+      Jump_Character_86: -625869923014720479
+      Jump_Character_87: 7350243215157107792
+      Jump_Character_88: -3900658190710632679
+      Jump_Character_89: -1560874614086270098
+      Jump_Character_9: 1114461915759521815
+      Jump_Character_90: 3650940356315207554
+      Jump_Character_91: -799538743011847819
+      Jump_Character_92: 4486904468860841910
+      Jump_Character_93: -972413047826378576
+      Jump_Character_94: -3260242168932703683
+      Jump_Character_95: -2435158526787278044
+      Jump_Character_96: 160988653151621231
+      Jump_Character_97: -8310933839367226920
+      Jump_Character_98: -6071757521567230589
+      Jump_Character_99: 1551233450959721949
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
