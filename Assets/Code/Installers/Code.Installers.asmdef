@@ -1,13 +1,20 @@
 ﻿{
-  "name": "Code.Installers",
-  "rootNamespace": "Code.Installers",
-  "includePlatforms": [],
-  "excludePlatforms": [],
-  "allowUnsafeCode": false,
-  "overrideReferences": false,
-  "precompiledReferences": [],
-  "autoReferenced": true,
-  "defineConstraints": [],
-  "versionDefines": [],
-  "noEngineReferences": true
+    "name": "Code.Installers",
+    "rootNamespace": "Code.Installers",
+    "references": [
+        "Code.Domain",
+        "Code.Application",
+        "Code.Infrastructure",
+        "Code.Presentation",
+        "Reflex"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
 }
