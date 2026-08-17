@@ -4,6 +4,7 @@
     "references": [
         "Code.Domain",
         "Code.Application",
+        "Unity.InputSystem",
         "Reflex"
     ],
     "includePlatforms": [],
