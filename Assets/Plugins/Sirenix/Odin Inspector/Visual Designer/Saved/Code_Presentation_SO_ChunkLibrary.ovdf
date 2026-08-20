@@ -1,0 +1,78 @@
+OVDF v1.1
+Code.Presentation.SO.ChunkLibrary, Code.Presentation
+MetaGuid:8437a2a49f2ce1046b1e58e356dff571
+
+# $tgRoot
+Position: $root:0
++ [Sirenix.OdinInspector.TabGroupAttribute]
+	GroupName = "Tabs"
+
+# $tabChunks
+Position: $tgRoot:0
++ [Sirenix.OdinInspector.TabGroupAttribute+TabSubGroupAttribute]
+	GroupName = "Chunks"
+	Name = "Chunks"
+	TextColor = "RGBA(0.300, 0.700, 1.000, 1.000)"
+
+# $tabActions
+Position: $tgRoot:1
++ [Sirenix.OdinInspector.TabGroupAttribute+TabSubGroupAttribute]
+	GroupName = "Actions"
+	Name = "Actions"
+	TextColor = "RGBA(0.900, 0.600, 0.200, 1.000)"
+
+# _grounds
+Position: $tabChunks:0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Grounds"
++ [Sirenix.OdinInspector.ListDrawerSettingsAttribute]
+	ShowItemCount = True
+	DraggableItems = True
+	ShowPaging = True
+
+# _obstaclePool
+Position: $tabChunks:1
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Obstacle Pool"
++ [Sirenix.OdinInspector.ListDrawerSettingsAttribute]
+	ShowItemCount = True
+	DraggableItems = True
+	ShowPaging = True
+
+# _cleanZoneChunk
+Position: $tabChunks:2
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Clean Zone Chunk"
++ [Sirenix.OdinInspector.PreviewFieldAttribute]
+	Height = 60
++ [Sirenix.OdinInspector.RequiredAttribute]
+	MessageType = Error
+
+# ToChunkPool()
+Position: $tabActions:0
++ [Sirenix.OdinInspector.ButtonAttribute]
+	Style = CompactBox
+	buttonHeight = 32
+	HasDefinedButtonHeight = True
++ [Sirenix.OdinInspector.GUIColorAttribute]
+	GetColor = "RGBA(0.300, 0.700, 1.000, 1.000)"
+
+# FindPrefab(string)
+Position: $tabActions:1
++ [Sirenix.OdinInspector.ButtonAttribute]
+	Style = CompactBox
+	buttonHeight = 32
+	HasDefinedButtonHeight = True
++ [Sirenix.OdinInspector.GUIColorAttribute]
+	GetColor = "RGBA(0.300, 0.700, 1.000, 1.000)"
+
+# Validate()
+Position: $tabActions:2
++ [Sirenix.OdinInspector.ButtonAttribute]
+	Style = CompactBox
+	buttonHeight = 32
+	HasDefinedButtonHeight = True
++ [Sirenix.OdinInspector.GUIColorAttribute]
+	GetColor = "RGBA(0.900, 0.600, 0.200, 1.000)"
+
+</content>

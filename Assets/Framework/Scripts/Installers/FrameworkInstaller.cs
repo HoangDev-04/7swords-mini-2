@@ -2,6 +2,8 @@ using Framework.Domain.Contracts;
 using Framework.Infrastructure.DI;
 using Framework.Infrastructure.Messaging;
 using Framework.Infrastructure.Persistence;
+using Loxodon.Framework.Binding;
+using Loxodon.Framework.Contexts;
 using Loxodon.Framework.Messaging;
 using Reflex.Core;
 using UnityEngine;
@@ -12,6 +14,19 @@ namespace Framework.Installers
 {
     public sealed class FrameworkInstaller : MonoBehaviour, IInstaller
     {
+        private static bool _bindingServiceStarted;
+
+        private void Awake()
+        {
+            if (_bindingServiceStarted)
+            {
+                return;
+            }
+
+            _bindingServiceStarted = true;
+            new BindingServiceBundle(Context.GetApplicationContext().GetContainer()).Start();
+        }
+
         public void InstallBindings(ContainerBuilder containerBuilder)
         {
             containerBuilder.RegisterFactory<IMessenger>(

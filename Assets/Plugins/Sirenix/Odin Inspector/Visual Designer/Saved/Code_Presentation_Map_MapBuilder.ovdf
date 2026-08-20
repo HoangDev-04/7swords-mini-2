@@ -1,0 +1,15 @@
+OVDF v1.1
+Code.Presentation.Map.MapBuilder, Code.Presentation
+MetaGuid:44ffc380cc792674293bfa7b1ec94dc1
+
+# _chunkRoot
+Position: $root:0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Chunk Root"
++ [Sirenix.OdinInspector.PreviewFieldAttribute]
+	Height = 60
++ [Sirenix.OdinInspector.RequiredAttribute]
+	MessageType = Error
+	ErrorMessage = "Chunk root transform is required for map generation."
+
+</content>

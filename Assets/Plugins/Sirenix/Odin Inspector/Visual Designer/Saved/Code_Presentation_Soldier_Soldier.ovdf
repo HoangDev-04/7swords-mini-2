@@ -1,0 +1,33 @@
+OVDF v1.1
+Code.Presentation.Soldier.Soldier, Code.Presentation
+MetaGuid:2db0869feeae5f549bda11c753d9e79b
+
+# $TkRmVnNvbGRpZXJUYWJz
+Position: $root:0
++ [Sirenix.OdinInspector.TabGroupAttribute]
+	GroupName = "SoldierTabs"
+
+# $VGFiQWN0aW9ucw==
+Position: $TkRmVnNvbGRpZXJUYWJz:0
++ [Sirenix.OdinInspector.TabGroupAttribute+TabSubGroupAttribute]
+	GroupName = "Actions"
+	Name = "Actions"
+	TextColor = "RGBA(1.000, 0.600, 0.200, 1.000)"
+
+# PickUp()
+Position: $VGFiQWN0aW9ucw==:0
++ [Sirenix.OdinInspector.ButtonAttribute]
+	Style = CompactBox
+	buttonHeight = 32
+	HasDefinedButtonHeight = True
++ [Sirenix.OdinInspector.GUIColorAttribute]
+	GetColor = "RGBA(0.300, 0.850, 0.400, 1.000)"
+
+# Die(float)
+Position: $VGFiQWN0aW9ucw==:1
++ [Sirenix.OdinInspector.ButtonAttribute]
+	Style = CompactBox
+	buttonHeight = 32
+	HasDefinedButtonHeight = True
++ [Sirenix.OdinInspector.GUIColorAttribute]
+	GetColor = "RGBA(0.900, 0.300, 0.300, 1.000)"

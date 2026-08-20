@@ -1,0 +1,33 @@
+OVDF v1.1
+Code.Presentation.Soldier.SoldierRunner, Code.Presentation
+MetaGuid:e6fc1d1d44d4f2241b6fc46f06639067
+
+# $UnVubmVyVGFicw==
+Position: $root:0
++ [Sirenix.OdinInspector.TabGroupAttribute]
+	GroupName = "RunnerTabs"
+
+# $VGFiQWN0aW9ucw==
+Position: $UnVubmVyVGFicw==:0
++ [Sirenix.OdinInspector.TabGroupAttribute+TabSubGroupAttribute]
+	GroupName = "Actions"
+	Name = "Actions"
+	TextColor = "RGBA(1.000, 0.600, 0.200, 1.000)"
+
+# StartRunning()
+Position: $VGFiQWN0aW9ucw==:0
++ [Sirenix.OdinInspector.ButtonAttribute]
+	Style = CompactBox
+	buttonHeight = 32
+	HasDefinedButtonHeight = True
++ [Sirenix.OdinInspector.GUIColorAttribute]
+	GetColor = "RGBA(0.300, 0.850, 0.400, 1.000)"
+
+# PressJump()
+Position: $VGFiQWN0aW9ucw==:1
++ [Sirenix.OdinInspector.ButtonAttribute]
+	Style = CompactBox
+	buttonHeight = 32
+	HasDefinedButtonHeight = True
++ [Sirenix.OdinInspector.GUIColorAttribute]
+	GetColor = "RGBA(0.300, 0.700, 1.000, 1.000)"

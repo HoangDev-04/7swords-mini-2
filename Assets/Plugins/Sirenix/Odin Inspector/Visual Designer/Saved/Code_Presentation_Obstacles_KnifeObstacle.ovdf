@@ -1,0 +1,15 @@
+OVDF v1.1
+Code.Presentation.Obstacles.KnifeObstacle, Code.Presentation
+MetaGuid:d92be6e09ec67fe47b759164c105de01
+
+# _rotationSpeed
+Position: $root:0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Rotation Speed"
++ [Sirenix.OdinInspector.PropertyRangeAttribute]
+	Min = 0
+	Max = 720
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "deg/s"
+
+</content>

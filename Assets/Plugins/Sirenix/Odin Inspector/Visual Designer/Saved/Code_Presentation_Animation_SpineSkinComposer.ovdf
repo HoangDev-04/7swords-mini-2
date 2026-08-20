@@ -1,0 +1,29 @@
+OVDF v1.1
+Code.Presentation.Animation.SpineSkinComposer, Code.Presentation
+MetaGuid:a526a3184ae3aa042875e13af6f2a6c4
+
+# _categories
+Position: $root:0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Categories"
++ [Sirenix.OdinInspector.ListDrawerSettingsAttribute]
+	ShowItemCount = True
+	DraggableItems = True
+
+# _selectedSkins
+Position: $root:1
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Selected Skins"
++ [Sirenix.OdinInspector.ListDrawerSettingsAttribute]
+	ShowItemCount = True
+	DraggableItems = True
+
+# Apply()
+Position: $root:2
++ [Sirenix.OdinInspector.ButtonAttribute]
+	Name = "Apply Skins"
+	Style = CompactBox
+	buttonHeight = 32
+	HasDefinedButtonHeight = True
++ [Sirenix.OdinInspector.GUIColorAttribute]
+	GetColor = "RGBA(0.200, 0.800, 0.400, 1.000)"

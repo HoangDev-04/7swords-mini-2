@@ -1,0 +1,20 @@
+{
+    "name": "Code.Presentation.Animation.Editor",
+    "rootNamespace": "Code.Presentation.Animation.Editor",
+    "references": [
+        "Code.Presentation",
+        "spine-unity",
+        "spine-csharp"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

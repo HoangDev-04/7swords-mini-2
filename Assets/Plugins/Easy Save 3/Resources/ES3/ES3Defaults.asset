@@ -42,6 +42,10 @@ MonoBehaviour:
     - BakingSheet.Google
     - BakingSheet.Json
     - BakingSheet.ScriptableObject
+    - Code.Application
+    - Code.Domain
+    - Code.Installers
+    - Code.Presentation
     - EasySave3
     - Framework.Domain
     - Framework.Infrastructure
@@ -52,6 +56,7 @@ MonoBehaviour:
     - Loxodon.Framework
     - Loxodon.Framework.Addressable
     - Loxodon.Framework.Localization.CSV
+    - Loxodon.Framework.OSA
     - Loxodon.Framework.TextFormatting
     - Loxodon.Framework.TextMeshPro
     - Loxodon.Log

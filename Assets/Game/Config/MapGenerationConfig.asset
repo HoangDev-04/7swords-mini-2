@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7fc594b015996f4889449224404ca0d, type: 3}
+  m_Name: MapGenerationConfig
+  m_EditorClassIdentifier: Code.Presentation::Code.Presentation.Map.MapGenerationConfig
+  _chunkLibrary: {fileID: 11400000, guid: 53f734a6b1e147d4e85c2df2686ec85c, type: 2}
+  _gapJumpFactor: 0.8
+  _obstacleDensityEarly: 0.27916667
+  _obstacleDensityLate: 0.35
+  _cleanStart: 50
+  _cleanEnd: 40

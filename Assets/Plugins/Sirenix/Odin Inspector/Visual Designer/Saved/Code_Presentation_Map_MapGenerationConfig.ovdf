@@ -1,0 +1,73 @@
+OVDF v1.1
+Code.Presentation.Map.MapGenerationConfig, Code.Presentation
+MetaGuid:f7fc594b015996f4889449224404ca0d
+
+# $tgRoot
+Position: $root:0
++ [Sirenix.OdinInspector.TabGroupAttribute]
+	GroupName = "Tabs"
+
+# $tabChunks
+Position: "tgRoot":0
++ [Sirenix.OdinInspector.TabGroupAttribute+TabSubGroupAttribute]
+	GroupName = "Chunks"
+	Name = "Chunks"
+	TextColor = "RGBA(0.300, 0.700, 1.000, 1.000)"
+
+# $tabObstacle
+Position: "tgRoot":1
++ [Sirenix.OdinInspector.TabGroupAttribute+TabSubGroupAttribute]
+	GroupName = "Obstacle"
+	Name = "Obstacle"
+	TextColor = "RGBA(0.900, 0.400, 0.400, 1.000)"
+
+# $tabSafety
+Position: "tgRoot":2
++ [Sirenix.OdinInspector.TabGroupAttribute+TabSubGroupAttribute]
+	GroupName = "Safety"
+	Name = "Safety"
+	TextColor = "RGBA(0.400, 0.800, 0.400, 1.000)"
+
+# _chunkLibrary
+Position: "tabChunks":0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Chunk Library"
++ [Sirenix.OdinInspector.PreviewFieldAttribute]
+	Height = 60
++ [Sirenix.OdinInspector.RequiredAttribute]
+	MessageType = Error
+
+# _gapJumpFactor
+Position: "tabChunks":1
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Gap Jump Factor"
++ [Sirenix.OdinInspector.PropertyRangeAttribute]
+	Min = 0
+	Max = 2
+
+# _obstacleDensityEarly
+Position: "tabObstacle":0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Obstacle Density Early"
+- [UnityEngine.RangeAttribute]
++ [Sirenix.OdinInspector.PropertyRangeAttribute]
+	Max = 1
+
+# _obstacleDensityLate
+Position: "tabObstacle":1
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Obstacle Density Late"
+
+# _cleanStart
+Position: "tabSafety":0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Clean Start"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "units"
+
+# _cleanEnd
+Position: "tabSafety":1
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Clean End"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "units"

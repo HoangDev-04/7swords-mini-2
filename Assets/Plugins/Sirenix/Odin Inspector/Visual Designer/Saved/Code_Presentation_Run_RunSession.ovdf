@@ -1,0 +1,21 @@
+OVDF v1.1
+Code.Presentation.Run.RunSession, Code.Presentation
+MetaGuid:31f8d8d1e0e42e44bb63fd9ca6181916
+
+# $infoBoxSession
+Position: $root:0
++ [Sirenix.OdinInspector.InfoBoxAttribute]
+	Message = "RunSession has no serialized fields. It publishes RunStarted via IEventBus on StartRun()."
+	InfoMessageType = Info
+
+# StartRun()
+Position: $root:1
++ [Sirenix.OdinInspector.ButtonAttribute]
+	Style = CompactBox
+	buttonHeight = 32
+	HasDefinedButtonHeight = True
+	Name = "Start Run"
++ [Sirenix.OdinInspector.GUIColorAttribute]
+	GetColor = "RGBA(0.200, 0.800, 0.400, 1.000)"
+
+</content>

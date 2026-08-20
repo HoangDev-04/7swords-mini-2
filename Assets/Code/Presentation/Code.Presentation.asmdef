@@ -1,11 +1,20 @@
-﻿{
+{
     "name": "Code.Presentation",
     "rootNamespace": "Code.Presentation",
     "references": [
         "Code.Domain",
         "Code.Application",
         "Unity.InputSystem",
-        "Reflex"
+        "Reflex",
+        "spine-unity",
+        "spine-csharp",
+        "Unity.Cinemachine",
+        "Sirenix.OdinInspector.Modules.UnityMathematics",
+        "UniTask",
+        "Framework.Domain",
+        "Framework.Presentation",
+        "Loxodon.Framework",
+        "Unity.TextMeshPro"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

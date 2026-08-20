@@ -1,0 +1,37 @@
+using Spine.Unity;
+using UnityEngine;
+
+namespace Code.Presentation.Animation
+{
+    public enum AnimState { Idle, Run, Jump, Die }
+
+    public sealed class SpineAnimator : MonoBehaviour
+    {
+        public static AnimState ResolveState(bool grounded) => grounded ? AnimState.Run : AnimState.Jump;
+
+        [SerializeField] private string _idleClip = "Idle";
+        [SerializeField] private string _runClip = "Run";
+        [SerializeField] private string _jumpClip = "Jump";
+        [SerializeField] private string _dieClip = "Jump2";
+
+        private SkeletonAnimation? _skeleton;
+        private AnimState _current = AnimState.Idle;
+
+        private void Awake() => _skeleton = GetComponent<SkeletonAnimation>();
+
+        public void SetState(AnimState state)
+        {
+            if (state == _current || _skeleton == null) return;
+            _current = state;
+            var clip = state switch
+            {
+                AnimState.Run => _runClip,
+                AnimState.Jump => _jumpClip,
+                AnimState.Die => _dieClip,
+                _ => _idleClip
+            };
+            var loop = state is AnimState.Idle or AnimState.Run;
+            _skeleton.AnimationState.SetAnimation(0, clip, loop);
+        }
+    }
+}

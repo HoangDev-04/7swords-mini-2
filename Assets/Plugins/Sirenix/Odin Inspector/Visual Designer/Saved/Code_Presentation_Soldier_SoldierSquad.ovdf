@@ -1,0 +1,49 @@
+OVDF v1.1
+Code.Presentation.Soldier.SoldierSquad, Code.Presentation
+MetaGuid:3358a6781f761064ba7e23691567e17f
+
+# $U3F1YWRUYWJz
+Position: $root:0
++ [Sirenix.OdinInspector.TabGroupAttribute]
+	GroupName = "SquadTabs"
+
+# $VGFiQ29uZmln
+Position: $U3F1YWRUYWJz:0
++ [Sirenix.OdinInspector.TabGroupAttribute+TabSubGroupAttribute]
+	GroupName = "Config"
+	Name = "Config"
+	TextColor = "RGBA(0.300, 0.700, 1.000, 1.000)"
+
+# $VGFiQWN0aW9ucw==
+Position: $U3F1YWRUYWJz:1
++ [Sirenix.OdinInspector.TabGroupAttribute+TabSubGroupAttribute]
+	GroupName = "Actions"
+	Name = "Actions"
+	TextColor = "RGBA(1.000, 0.600, 0.200, 1.000)"
+
+# _soldierPrefab
+Position: $VGFiQ29uZmln:0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Soldier Prefab"
++ [Sirenix.OdinInspector.PreviewFieldAttribute]
+	Height = 60
++ [Sirenix.OdinInspector.RequiredAttribute]
+	MessageType = Error
+	ErrorMessage = "Soldier prefab is required for squad spawning."
+
+# _jumpAction
+Position: $VGFiQ29uZmln:1
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Jump Action"
++ [Sirenix.OdinInspector.RequiredAttribute]
+	MessageType = Error
+	ErrorMessage = "Jump input action reference is required."
+
+# KillFromHazard()
+Position: $VGFiQWN0aW9ucw==:0
++ [Sirenix.OdinInspector.ButtonAttribute]
+	Style = CompactBox
+	buttonHeight = 32
+	HasDefinedButtonHeight = True
++ [Sirenix.OdinInspector.GUIColorAttribute]
+	GetColor = "RGBA(0.900, 0.300, 0.300, 1.000)"

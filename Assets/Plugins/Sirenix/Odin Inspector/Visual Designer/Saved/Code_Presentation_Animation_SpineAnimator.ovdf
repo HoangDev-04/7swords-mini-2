@@ -1,0 +1,32 @@
+OVDF v1.1
+Code.Presentation.Animation.SpineAnimator, Code.Presentation
+MetaGuid:3b4fb0bf30a4772439ac86d75d759103
+
+# _idleClip
+Position: $root:0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Idle Clip"
+
+# _runClip
+Position: $root:1
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Run Clip"
+
+# _jumpClip
+Position: $root:2
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Jump Clip"
+
+# _dieClip
+Position: $root:3
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Die Clip"
+
+# SetState(AnimState)
+Position: $root:4
++ [Sirenix.OdinInspector.ButtonAttribute]
+	Style = CompactBox
+	buttonHeight = 32
+	HasDefinedButtonHeight = True
++ [Sirenix.OdinInspector.GUIColorAttribute]
+	GetColor = "RGBA(0.300, 0.700, 1.000, 1.000)"

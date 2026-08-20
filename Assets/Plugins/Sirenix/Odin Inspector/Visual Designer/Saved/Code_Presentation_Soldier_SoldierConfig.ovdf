@@ -1,0 +1,115 @@
+OVDF v1.1
+Code.Presentation.Soldier.SoldierConfig, Code.Presentation
+MetaGuid:a09b1ef935818cf45a8fa5b179a04722
+
+# $tgRoot
+Position: $root:0
++ [Sirenix.OdinInspector.TabGroupAttribute]
+	GroupName = "Tabs"
+
+# $tabFormation
+Position: $tgRoot:0
++ [Sirenix.OdinInspector.TabGroupAttribute+TabSubGroupAttribute]
+	GroupName = "Formation"
+	Name = "Formation"
+	TextColor = "RGBA(0.300, 0.700, 1.000, 1.000)"
+
+# $tabPickup
+Position: $tgRoot:1
++ [Sirenix.OdinInspector.TabGroupAttribute+TabSubGroupAttribute]
+	GroupName = "Pickup"
+	Name = "Pickup"
+	TextColor = "RGBA(0.900, 0.600, 0.200, 1.000)"
+
+# $tabVisual
+Position: $tgRoot:2
++ [Sirenix.OdinInspector.TabGroupAttribute+TabSubGroupAttribute]
+	GroupName = "Visual"
+	Name = "Visual"
+	TextColor = "RGBA(0.400, 0.800, 0.400, 1.000)"
+
+# _spacing
+Position: $tabFormation:0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Spacing"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "units"
+
+# _troopSpacing
+Position: $tabFormation:1
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Troop Spacing"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "units"
+
+# _clusterRadius
+Position: $tabFormation:2
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Cluster Radius"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "units"
+
+# _pickupRadius
+Position: $tabPickup:0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Pickup Radius"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "units"
+
+# _maxPickupPerBatch
+Position: $tabPickup:1
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Max Pickup Per Batch"
++ [Sirenix.OdinInspector.PropertyRangeAttribute]
+	Min = 1
+	Max = 20
+
+# _pickupCooldown
+Position: $tabPickup:2
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Pickup Cooldown"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "s"
+
+# _fallDeathY
+Position: $tabVisual:0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Fall Death Y"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "units"
+
+# _renderCap
+Position: $tabVisual:1
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Render Cap"
++ [Sirenix.OdinInspector.PropertyRangeAttribute]
+	Min = 1
+	Max = 200
+
+# _dieDuration
+Position: $tabVisual:2
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Die Duration"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "s"
+
+# _visualOffsetY
+Position: $tabVisual:3
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Visual Offset Y"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "units"
+
+# _groundOffset
+Position: $tabVisual:4
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Ground Offset"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "units"
+
+# _colliderSize
+Position: $tabVisual:5
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Collider Size"
+
+</content>

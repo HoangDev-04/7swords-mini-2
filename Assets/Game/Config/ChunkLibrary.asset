@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8437a2a49f2ce1046b1e58e356dff571, type: 3}
+  m_Name: ChunkLibrary
+  m_EditorClassIdentifier: Code.Presentation::Code.Presentation.SO.ChunkLibrary
+  _grounds:
+  - Prefab: {fileID: 1107491099954943119, guid: 8e8cc6083363bf74cb9f0a9c273069c7, type: 3}
+  - Prefab: {fileID: 4323168776285190807, guid: e140f94d07af8944791b3611ff1959cb, type: 3}
+  - Prefab: {fileID: 4787361247351069916, guid: 694d8392fff171b488289d316884510d, type: 3}
+  _obstaclePool: []
+  _cleanZoneChunk: {fileID: 4787361247351069916, guid: 694d8392fff171b488289d316884510d, type: 3}

@@ -1,0 +1,30 @@
+OVDF v1.1
+Code.Installers.GameInstaller, Code.Installers
+MetaGuid:4ff6f34a54cdaf343a48af4b071f6657
+
+# _runConfig
+Position: $root:0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Run Config"
++ [Sirenix.OdinInspector.PreviewFieldAttribute]
+	Height = 60
++ [Sirenix.OdinInspector.RequiredAttribute]
+	MessageType = Error
+
+# _soldierConfig
+Position: $root:1
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Soldier Config"
++ [Sirenix.OdinInspector.PreviewFieldAttribute]
+	Height = 60
++ [Sirenix.OdinInspector.RequiredAttribute]
+	MessageType = Error
+
+# _mapGenConfig
+Position: $root:2
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Map Gen Config"
++ [Sirenix.OdinInspector.PreviewFieldAttribute]
+	Height = 60
++ [Sirenix.OdinInspector.RequiredAttribute]
+	MessageType = Error

@@ -1,0 +1,11 @@
+OVDF v1.1
+Code.Presentation.Player.PlayerRunner, Code.Presentation
+MetaGuid:d961169b38ab2854bb75e42ff792d382
+
+# $infoBoxRunner
+Position: $root:0
++ [Sirenix.OdinInspector.InfoBoxAttribute]
+	Message = "PlayerRunner has no serialized fields. Movement is driven entirely by RunConfig.RunSpeed via DI."
+	InfoMessageType = Info
+
+</content>

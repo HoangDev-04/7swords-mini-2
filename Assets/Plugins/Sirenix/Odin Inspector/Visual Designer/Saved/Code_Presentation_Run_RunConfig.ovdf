@@ -1,0 +1,91 @@
+OVDF v1.1
+Code.Presentation.Run.RunConfig, Code.Presentation
+MetaGuid:df8bd4fbbcb030541bb20115436bab83
+
+# $tgRoot
+Position: $root:0
++ [Sirenix.OdinInspector.TabGroupAttribute]
+	GroupName = "Tabs"
+
+# $tabMovement
+Position: "tgRoot":0
++ [Sirenix.OdinInspector.TabGroupAttribute+TabSubGroupAttribute]
+	GroupName = "Movement"
+	Name = "Movement"
+	TextColor = "RGBA(0.300, 0.700, 1.000, 1.000)"
+
+# $tabJump
+Position: "tgRoot":1
++ [Sirenix.OdinInspector.TabGroupAttribute+TabSubGroupAttribute]
+	GroupName = "Jump"
+	Name = "Jump"
+	TextColor = "RGBA(0.900, 0.600, 0.200, 1.000)"
+
+# $tabRun
+Position: "tgRoot":2
++ [Sirenix.OdinInspector.TabGroupAttribute+TabSubGroupAttribute]
+	GroupName = "Run"
+	Name = "Run"
+	TextColor = "RGBA(0.400, 0.800, 0.400, 1.000)"
+
+# _runSpeed
+Position: "tabMovement":0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Run Speed"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "units/s"
+
+# _jumpHeight
+Position: "tabJump":0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Jump Height"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "units"
+
+# _jumpHoldTime
+Position: "tabJump":1
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Jump Hold Time"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "s"
+
+# _jumpReleaseVelocityMultiplier
+Position: "tabJump":2
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Jump Release Velocity Multiplier"
+
+# _fallGravityMultiplier
+Position: "tabJump":3
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Fall Gravity Multiplier"
++ [Sirenix.OdinInspector.PropertyRangeAttribute]
+	Min = 1
+	Max = 5
+
+# _coyoteTime
+Position: "tabJump":4
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Coyote Time"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "s"
+
+# _jumpBufferTime
+Position: "tabJump":5
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Jump Buffer Time"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "s"
+
+# _mapLength
+Position: "tabRun":0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Map Length"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "units"
+
+# _timerSeconds
+Position: "tabRun":1
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Timer Seconds"
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "s"

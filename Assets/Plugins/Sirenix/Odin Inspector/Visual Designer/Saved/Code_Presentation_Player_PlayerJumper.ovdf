@@ -1,0 +1,21 @@
+OVDF v1.1
+Code.Presentation.Player.PlayerJumper, Code.Presentation
+MetaGuid:8fc16b202a9338044987dd5df006bc38
+
+# _jumpAction
+Position: $root:0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Jump Action"
++ [Sirenix.OdinInspector.RequiredAttribute]
+	MessageType = Error
+
+# RequestJump()
+Position: $root:1
++ [Sirenix.OdinInspector.ButtonAttribute]
+	Style = CompactBox
+	buttonHeight = 32
+	HasDefinedButtonHeight = True
++ [Sirenix.OdinInspector.GUIColorAttribute]
+	GetColor = "RGBA(0.300, 0.850, 1.000, 1.000)"
+
+</content>

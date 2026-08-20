@@ -1,0 +1,15 @@
+OVDF v1.1
+Code.Presentation.Obstacles.BombObstacle, Code.Presentation
+MetaGuid:1840e0b4b3e5c5e4480c884a76fad020
+
+# _destroyDelay
+Position: $root:0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Destroy Delay"
++ [Sirenix.OdinInspector.PropertyRangeAttribute]
+	Min = 0
+	Max = 2
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "s"
+
+</content>

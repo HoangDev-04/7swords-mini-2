@@ -1,0 +1,25 @@
+OVDF v1.1
+Code.Presentation.Soldier.SoldierSpawner, Code.Presentation
+MetaGuid:372f237d1c9a8f44d95a8f0f9ed52243
+
+# $U3Bhd25lclRhYnM=
+Position: $root:0
++ [Sirenix.OdinInspector.TabGroupAttribute]
+	GroupName = "SpawnerTabs"
+
+# $VGFiQ29uZmln
+Position: $U3Bhd25lclRhYnM=:0
++ [Sirenix.OdinInspector.TabGroupAttribute+TabSubGroupAttribute]
+	GroupName = "Config"
+	Name = "Config"
+	TextColor = "RGBA(0.300, 0.700, 1.000, 1.000)"
+
+# _soldierPrefab
+Position: $VGFiQ29uZmln:0
++ [Sirenix.OdinInspector.LabelTextAttribute]
+	Text = "Soldier Prefab"
++ [Sirenix.OdinInspector.PreviewFieldAttribute]
+	Height = 60
++ [Sirenix.OdinInspector.RequiredAttribute]
+	MessageType = Error
+	ErrorMessage = "Soldier prefab is required for spawning."

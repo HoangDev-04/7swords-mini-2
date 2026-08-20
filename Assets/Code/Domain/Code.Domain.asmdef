@@ -1,13 +1,16 @@
-﻿{
-  "name": "Code.Domain",
-  "rootNamespace": "Code.Domain",
-  "includePlatforms": [],
-  "excludePlatforms": [],
-  "allowUnsafeCode": false,
-  "overrideReferences": false,
-  "precompiledReferences": [],
-  "autoReferenced": true,
-  "defineConstraints": [],
-  "versionDefines": [],
-  "noEngineReferences": true
+{
+    "name": "Code.Domain",
+    "rootNamespace": "Code.Domain",
+    "references": [
+        "GUID:6774bda762c2e6e4eb6c353f8b52673e"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
 }

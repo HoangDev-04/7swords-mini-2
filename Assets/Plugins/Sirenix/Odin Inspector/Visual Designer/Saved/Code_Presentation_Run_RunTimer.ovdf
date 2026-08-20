@@ -1,0 +1,11 @@
+OVDF v1.1
+Code.Presentation.Run.RunTimer, Code.Presentation
+MetaGuid:0b8ecf17ae3fffb4ea2ce11c5f92bf5f
+
+# $infoBoxTimer
+Position: $root:0
++ [Sirenix.OdinInspector.InfoBoxAttribute]
+	Message = "RunTimer has no serialized fields. Timer duration is driven by RunConfig.TimerSeconds via DI."
+	InfoMessageType = Info
+
+</content>
