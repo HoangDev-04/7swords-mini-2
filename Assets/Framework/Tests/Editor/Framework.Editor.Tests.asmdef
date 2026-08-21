@@ -3,6 +3,8 @@
     "rootNamespace": "Framework.Editor.Tests",
     "references": [
         "Framework.Editor",
+        "Framework.Domain",
+        "Framework.Feel",
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner"
     ],

@@ -1,7 +1,9 @@
+using Framework.Infrastructure.Pooling;
 using Code.Presentation;
 using Code.Presentation.Map;
 using Code.Presentation.Run;
 using Code.Presentation.Soldier;
+using Framework.Feel;
 using Reflex.Core;
 using UnityEngine;
 using Lifetime = Reflex.Enums.Lifetime;
@@ -14,6 +16,8 @@ namespace Code.Installers
         [SerializeField] private RunConfig _runConfig = null!;
         [SerializeField] private SoldierConfig _soldierConfig = null!;
         [SerializeField] private MapGenerationConfig _mapGenConfig = null!;
+        [SerializeField] private FeelMap _feelMap = null!;
+        [SerializeField] private FeelPlayer _feelPlayer = null!;
 
         public void InstallBindings(ContainerBuilder containerBuilder)
         {
@@ -31,6 +35,26 @@ namespace Code.Installers
                 _ => _mapGenConfig,
                 Lifetime.Singleton,
                 Resolution.Lazy);
+
+            containerBuilder.RegisterFactory<FeelMap>(
+                _ => _feelMap,
+                Lifetime.Singleton,
+                Resolution.Lazy);
+
+            containerBuilder.RegisterFactory<IFeelPlayer>(
+                _ => _feelPlayer,
+                Lifetime.Singleton,
+                Resolution.Lazy);
+
+            containerBuilder.RegisterFactory<FeelResolver>(
+                container => new FeelResolver(
+                    container.Resolve<Framework.Domain.Contracts.IEventBus>(),
+                    container.Resolve<FeelMap>(),
+                    container.Resolve<IFeelPlayer>()),
+                Lifetime.Singleton,
+                Resolution.Lazy);
+
+            containerBuilder.RegisterType(typeof(PoolService), Lifetime.Singleton, Resolution.Lazy);
         }
     }
 }

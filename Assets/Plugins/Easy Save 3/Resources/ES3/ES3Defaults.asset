@@ -48,6 +48,7 @@ MonoBehaviour:
     - Code.Presentation
     - EasySave3
     - Framework.Domain
+    - Framework.Feel
     - Framework.Infrastructure
     - Framework.Installers
     - Framework.Presentation

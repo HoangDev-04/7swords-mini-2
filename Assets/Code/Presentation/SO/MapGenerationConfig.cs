@@ -12,6 +12,7 @@ namespace Code.Presentation.Map
         [Header("Obstacle")]
         [SerializeField, Range(0f, 1f)] private float _obstacleDensityEarly = 0.1f;
         [SerializeField, Range(0f, 1f)] private float _obstacleDensityLate = 0.3f;
+        [SerializeField] private float _minObstacleChunkLength = 8f;
 
         [Header("Safety")]
         [SerializeField] private float _cleanStart = 15f;
@@ -21,6 +22,7 @@ namespace Code.Presentation.Map
         public float GapJumpFactor => _gapJumpFactor;
         public float ObstacleDensityEarly => _obstacleDensityEarly;
         public float ObstacleDensityLate => _obstacleDensityLate;
+        public float MinObstacleChunkLength => _minObstacleChunkLength;
         public float CleanStart => _cleanStart;
         public float CleanEnd => _cleanEnd;
     }

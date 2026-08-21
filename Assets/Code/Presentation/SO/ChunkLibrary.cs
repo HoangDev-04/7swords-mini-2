@@ -19,6 +19,17 @@ namespace Code.Presentation.SO
         [SerializeField] private GameObject _cleanZoneChunk = null!;
 
         public IReadOnlyList<GameObject> ObstaclePool => _obstaclePool;
+
+        public IEnumerable<GameObject> GroundPrefabs
+        {
+            get
+            {
+                foreach (var entry in _grounds)
+                {
+                    yield return entry.Prefab;
+                }
+            }
+        }
         public string CleanZoneChunkId => _cleanZoneChunk != null ? _cleanZoneChunk.name : null;
 
         public ChunkPool ToChunkPool()

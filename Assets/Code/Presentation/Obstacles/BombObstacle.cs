@@ -7,6 +7,7 @@ namespace Code.Presentation.Obstacles
     public sealed class BombObstacle : MonoBehaviour
     {
         [SerializeField] private float _destroyDelay = 0.1f;
+        [SerializeField] private GameObject _explosionVfxPrefab = null!;
         private const float SoldierDieDuration = 0.3f;
 
         private void OnTriggerEnter2D(Collider2D other)
@@ -16,7 +17,8 @@ namespace Code.Presentation.Obstacles
                 return;
 
             GetComponent<BoxCollider2D>().enabled = false;
-            soldier.Die(SoldierDieDuration);
+            soldier.Die(charred: true);
+            Instantiate(_explosionVfxPrefab, transform.position, Quaternion.identity);
 
             Destroy(gameObject, _destroyDelay);
         }

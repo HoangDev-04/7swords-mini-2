@@ -46,3 +46,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Code.Presentation::Code.Presentation.SoldierSquad
   _soldierPrefab: {fileID: 8084579166929174773, guid: 8ed1839d5db8cde4f9264b3a799310b2, type: 3}
   _jumpAction: {fileID: 11400000, guid: ad4c308cdfe1dea47a1e64042b9b3e7b, type: 2}
+  _smokeVfxPrefab: {fileID: 6389882493629328098, guid: c17a244c6fc765b45ae809b290b38224, type: 3}

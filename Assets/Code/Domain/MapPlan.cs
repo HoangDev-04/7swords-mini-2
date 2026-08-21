@@ -11,6 +11,7 @@ namespace Code.Domain
         public float CleanStart;
         public float CleanEnd;
         public string CleanZoneChunkId;
+        public float MinObstacleChunkLength;
     }
 
     public readonly struct ChunkPlacement
@@ -132,7 +133,7 @@ namespace Code.Domain
                 float segmentStart = x;
                 do
                 {
-                    var ground = PickGround(ref lastGroundId, ref repeats);
+                    var ground = PickGround(ref lastGroundId, ref repeats, x);
                     chunks.Add(Place(ground, false, x, obstacleSlots));
                     x += ground.Length;
                 }
@@ -149,7 +150,7 @@ namespace Code.Domain
                 {
                     while (x < _mapLength)
                     {
-                        var ground = PickGround(ref lastGroundId, ref repeats);
+                        var ground = PickGround(ref lastGroundId, ref repeats, x);
                         chunks.Add(Place(ground, false, x, obstacleSlots));
                         x += ground.Length;
                     }
@@ -167,9 +168,9 @@ namespace Code.Domain
             return new MapPlan(segments, obstacleSlots, x, chunks);
         }
 
-        private ChunkDef PickGround(ref string lastId, ref int repeats)
+        private ChunkDef PickGround(ref string lastId, ref int repeats, float x)
         {
-            if (!string.IsNullOrEmpty(_config.CleanZoneChunkId))
+            if (x < _config.CleanStart && !string.IsNullOrEmpty(_config.CleanZoneChunkId))
             {
                 foreach (var ground in _pool.Grounds)
                 {
@@ -226,6 +227,11 @@ namespace Code.Domain
             if (isGap)
             {
                 return new ChunkPlacement(def.Id, true, x, def.Length);
+            }
+
+            if (def.Length < _config.MinObstacleChunkLength)
+            {
+                return new ChunkPlacement(def.Id, false, x, def.Length);
             }
 
             float segStart = x + GroundMargin;

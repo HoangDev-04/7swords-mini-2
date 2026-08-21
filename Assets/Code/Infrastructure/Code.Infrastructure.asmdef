@@ -1,13 +1,17 @@
-﻿{
-  "name": "Code.Infrastructure",
-  "rootNamespace": "Code.Infrastructure",
-  "includePlatforms": [],
-  "excludePlatforms": [],
-  "allowUnsafeCode": false,
-  "overrideReferences": false,
-  "precompiledReferences": [],
-  "autoReferenced": true,
-  "defineConstraints": [],
-  "versionDefines": [],
-  "noEngineReferences": true
+{
+    "name": "Code.Infrastructure",
+    "rootNamespace": "Code.Infrastructure",
+    "references": [
+        "GUID:f9329302e8899324fa7de01fb88a6eed",
+        "UnityEngine.CoreModule"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
 }

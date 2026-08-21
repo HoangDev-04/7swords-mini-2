@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using Spine.Unity;
 using UnityEngine;
 
 namespace Code.Presentation.Soldier
@@ -9,14 +10,43 @@ namespace Code.Presentation.Soldier
     {
         public static readonly List<Soldier> Idle = new();
 
+        [Header("Corpse Fall")]
+        [SerializeField] private Vector2 _tiltRange = new(-100f, 100f);
+        [SerializeField] private float _tiltDuration = 0.2f;
+        [SerializeField] private Vector2 _blastUpward = new(4f, 7f);
+        [SerializeField] private Vector2 _blastHorizontal = new(-2f, 2f);
+        [SerializeField] private float _killY = -15f;
+        [SerializeField] private float _corpseTimeout = 5f;
+
         public bool IsIdle { get; private set; } = true;
         public event Action<Soldier>? Died;
 
         private bool _dying;
+        private SkeletonAnimation? _skeleton;
+        private Color _originalColor;
+
+        private void EnsureSkeleton()
+        {
+            if (_skeleton == null)
+            {
+                _skeleton = GetComponentInChildren<SkeletonAnimation>();
+                if (_skeleton != null)
+                {
+                    _skeleton.Initialize(false);
+                    if (_skeleton.skeleton != null)
+                    {
+                        _originalColor = _skeleton.skeleton.GetColor();
+                    }
+                }
+            }
+        }
 
         private void OnEnable()
         {
-            if (IsIdle)
+            EnsureSkeleton();
+            ResetCorpseState();
+            IsIdle = true;
+            if (!Idle.Contains(this))
             {
                 Idle.Add(this);
             }
@@ -43,6 +73,103 @@ namespace Code.Presentation.Soldier
             _dying = true;
             Died?.Invoke(this);
             StartCoroutine(DieRoutine(duration));
+        }
+
+        public void Die(bool charred)
+        {
+            if (_dying || !gameObject.activeInHierarchy)
+            {
+                return;
+            }
+
+            _dying = true;
+            Died?.Invoke(this);
+
+            var runner = GetComponent<SoldierRunner>();
+            if (runner != null)
+            {
+                runner.enabled = false;
+            }
+
+            if (_skeleton != null)
+            {
+                _skeleton.timeScale = 0f;
+                if (charred && _skeleton.skeleton != null)
+                {
+                    _skeleton.skeleton.SetColor(Color.black);
+                }
+            }
+
+            var body = GetComponent<Rigidbody2D>();
+            if (body != null)
+            {
+                body.freezeRotation = false;
+                body.linearVelocity = new Vector2(
+                    UnityEngine.Random.Range(_blastHorizontal.x, _blastHorizontal.y),
+                    UnityEngine.Random.Range(_blastUpward.x, _blastUpward.y));
+            }
+
+            var col = GetComponent<Collider2D>();
+            if (col != null)
+            {
+                col.enabled = false;
+            }
+
+            StartCoroutine(CorpseFallRoutine());
+        }
+
+        private IEnumerator CorpseFallRoutine()
+        {
+            float targetZ = UnityEngine.Random.Range(_tiltRange.x, _tiltRange.y);
+            var startRotation = transform.rotation;
+            var targetRotation = Quaternion.Euler(0f, startRotation.eulerAngles.y, targetZ);
+
+            float t = 0f;
+            while (t < _tiltDuration)
+            {
+                t += Time.deltaTime;
+                transform.rotation = Quaternion.Slerp(startRotation, targetRotation, t / _tiltDuration);
+                yield return null;
+            }
+            transform.rotation = targetRotation;
+
+            float timer = 0f;
+            while (transform.position.y > _killY && timer < _corpseTimeout)
+            {
+                timer += Time.deltaTime;
+                yield return null;
+            }
+
+            gameObject.SetActive(false);
+        }
+
+        private void ResetCorpseState()
+        {
+            _dying = false;
+            transform.rotation = Quaternion.Euler(0f, transform.eulerAngles.y, 0f);
+
+            if (_skeleton != null)
+            {
+                _skeleton.timeScale = 1f;
+                if (_skeleton.skeleton != null)
+                {
+                    _skeleton.skeleton.SetColor(_originalColor);
+                }
+            }
+
+            var body = GetComponent<Rigidbody2D>();
+            if (body != null)
+            {
+                body.freezeRotation = true;
+                body.linearVelocity = Vector2.zero;
+                body.angularVelocity = 0f;
+            }
+
+            var col = GetComponent<Collider2D>();
+            if (col != null)
+            {
+                col.enabled = true;
+            }
         }
 
         private IEnumerator DieRoutine(float duration)

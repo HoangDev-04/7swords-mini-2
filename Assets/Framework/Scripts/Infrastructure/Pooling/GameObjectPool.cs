@@ -21,7 +21,9 @@ namespace Framework.Infrastructure.Pooling
                 () =>
                 {
                     _created++;
-                    return UnityEngine.Object.Instantiate(prefab, parent);
+                    var go = UnityEngine.Object.Instantiate(prefab, parent);
+                    go.name = prefab.name + " (Pool)";
+                    return go;
                 },
                 go => go.SetActive(true),
                 go => go.SetActive(false),

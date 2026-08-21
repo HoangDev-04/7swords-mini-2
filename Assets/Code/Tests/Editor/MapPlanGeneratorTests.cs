@@ -196,6 +196,35 @@ namespace Code.Tests.Editor
         }
 
         [Test]
+        public void ShortChunks_ProduceNoObstacleSlots()
+        {
+            var densityParams = new MapGenParams
+            {
+                GapJumpFactor = DefaultParams.GapJumpFactor,
+                ObstacleDensityEarly = 1f,
+                ObstacleDensityLate = 1f,
+                CleanStart = DefaultParams.CleanStart,
+                CleanEnd = DefaultParams.CleanEnd,
+                MinObstacleChunkLength = 5f
+            };
+            var grounds = new List<ChunkDef> { new("Ground_S", 4f), new("Ground_L", 12f) };
+
+            var plan = new MapPlanGenerator(12345, MaxJump, MapLength, densityParams, new ChunkPool(grounds)).Generate();
+
+            Assert.Greater(plan.ObstacleSlots.Count, 0, "long chunks should still receive slots");
+            foreach (float slot in plan.ObstacleSlots)
+            {
+                foreach (var chunk in plan.Chunks)
+                {
+                    if (!chunk.IsGap && slot >= chunk.X && slot < chunk.End)
+                    {
+                        Assert.AreEqual("Ground_L", chunk.ChunkId, $"slot {slot} landed on short chunk {chunk.ChunkId}");
+                    }
+                }
+            }
+        }
+
+        [Test]
         public void HundredMaps_DensityInRange()
         {
             // ponytail: uses custom params with non-zero density; DefaultParams has 0 density

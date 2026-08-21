@@ -48,6 +48,7 @@
   <Project Path="Unity.2D.SpriteShape.Runtime.csproj" />
   <Project Path="UnityEditor.TestRunner.csproj" />
   <Project Path="Assembly-CSharp-firstpass.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
   <Project Path="Unity.VisualScripting.Core.csproj" />
   <Project Path="Unity.RenderPipelines.Universal.Runtime.csproj" />
   <Project Path="Unity.UnifiedRayTracing.Runtime.csproj" />
@@ -79,10 +80,10 @@
   <Project Path="UniTask.Addressables.csproj" />
   <Project Path="UnityEditor.UI.csproj" />
   <Project Path="Unity.RenderPipelines.Universal.2D.Editor.Overrides.csproj" />
-  <Project Path="Assembly-CSharp.csproj" />
   <Project Path="spine-csharp.csproj" />
   <Project Path="Unity.2D.Sprite.Editor.csproj" />
   <Project Path="spine-unity.csproj" />
+  <Project Path="Framework.Feel.csproj" />
   <Project Path="Framework.Editor.csproj" />
   <Project Path="Unity.Multiplayer.Center.Common.csproj" />
   <Project Path="Loxodon.Framework.TextMeshPro.csproj" />
@@ -123,10 +124,10 @@
   <Project Path="Unity.RenderPipeline.Universal.ShaderLibrary.csproj" />
   <Project Path="Loxodon.Log.NLogger.csproj" />
   <Project Path="Loxodon.Framework.Localization.CSV.csproj" />
+  <Project Path="Framework.Editor.Tests.csproj" />
   <Project Path="Loxodon.Framework.OSA.csproj" />
   <Project Path="Loxodon.Framework.Localization.CSV.Editor.csproj" />
   <Project Path="Loxodon.Log.csproj" />
-  <Project Path="Framework.Editor.Tests.csproj" />
   <Project Path="Code.Presentation.Animation.Editor.csproj" />
   <Project Path="Unity.InputSystem.DocCodeSamples.csproj" />
   <Project Path="UniTask.Editor.csproj" />

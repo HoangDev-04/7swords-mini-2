@@ -16,7 +16,7 @@ namespace Code.Presentation.Obstacles
 
         private void OnTriggerEnter2D(Collider2D other)
         {
-            other.GetComponent<Code.Presentation.Soldier.Soldier>()?.Die(SoldierDieDuration);
+            other.GetComponent<Code.Presentation.Soldier.Soldier>()?.Die(charred: false);
         }
     }
 }

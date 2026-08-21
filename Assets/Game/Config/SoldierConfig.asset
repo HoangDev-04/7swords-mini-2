@@ -13,15 +13,12 @@ MonoBehaviour:
   m_Name: SoldierConfig
   m_EditorClassIdentifier: Code.Presentation::Code.Presentation.SoldierConfig
   _spacing: 20
-  _troopSpacing: 0.5
-  _staggerOffset: 0.27
+  _troopSpacing: 0.45
   _clusterRadius: 1
-  _pickupRadius: 1
+  _pickupRadius: 1.2
   _fallDeathY: -1.5
   _renderCap: 100
   _dieDuration: 0.4
   _visualOffsetY: 0.4
   _groundOffset: 0
   _colliderSize: {x: 0.9, y: 1.6}
-  _maxPickupPerBatch: 4
-  _pickupCooldown: 3

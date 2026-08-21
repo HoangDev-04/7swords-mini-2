@@ -9,7 +9,6 @@ namespace Code.Presentation.Soldier
     public sealed class SoldierRunner : MonoBehaviour
     {
         public event Action<SoldierRunner>? Fell;
-        public event Action? ChaseCompleted;
 
         private JumpGate _gate = null!;
         private Rigidbody2D _body = null!;
@@ -28,8 +27,6 @@ namespace Code.Presentation.Soldier
         private bool _activated;
         private bool _running;
         private bool _fell;
-        private bool _chasing;
-        private Vector2 _chaseOffset;
         private Collider2D _collider = null!;
         private SpineAnimator _animator = null!;
         private Soldier _soldier = null!;
@@ -53,18 +50,9 @@ namespace Code.Presentation.Soldier
             _activated = true;
         }
 
-        public bool IsChasing => _chasing;
-
         public void StartRunning()
         {
             _running = true;
-        }
-
-        public void StartChase(Vector2 targetPosition)
-        {
-            _chaseOffset = targetPosition - (Vector2)_head.position;
-            _chasing = true;
-            if (_collider != null) _collider.enabled = false;
         }
 
         public void SetHead(Transform head)
@@ -112,28 +100,6 @@ namespace Code.Presentation.Soldier
         {
             if (!_activated || !_running)
             {
-                return;
-            }
-
-            if (_chasing)
-            {
-                Vector2 chaseTarget = (Vector2)_head.position + _chaseOffset;
-                Vector2 currentPos = _body.position;
-                Vector2 newPos = Vector2.MoveTowards(currentPos, chaseTarget, _runSpeed * 2f * Time.fixedDeltaTime);
-                newPos.y = Mathf.Max(newPos.y, chaseTarget.y);
-                _body.MovePosition(newPos);
-
-                if (Vector2.Distance(newPos, chaseTarget) < 0.05f)
-                {
-                    if (Physics2D.Raycast(chaseTarget, Vector2.down, 0.5f, GroundFilter.layerMask).collider == null)
-                    {
-                        return;
-                    }
-
-                    _chasing = false;
-                    if (_collider != null) _collider.enabled = true;
-                    ChaseCompleted?.Invoke();
-                }
                 return;
             }
 

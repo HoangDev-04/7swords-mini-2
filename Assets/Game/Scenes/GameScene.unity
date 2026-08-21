@@ -273,6 +273,8 @@ MonoBehaviour:
   _runConfig: {fileID: 11400000, guid: 65037b3d5524f8d4d916cf8fe4a37795, type: 2}
   _soldierConfig: {fileID: 11400000, guid: 08078fe97fdbdc845ad5b87959fc2e33, type: 2}
   _mapGenConfig: {fileID: 11400000, guid: ca97a2b0fc9899548b4920b31765d702, type: 2}
+  _feelMap: {fileID: 11400000, guid: 95f3c7936f1d18d49af17aa50ac53dc9, type: 2}
+  _feelPlayer: {fileID: 699214052}
 --- !u!114 &160978403
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -810,7 +812,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 7.2836237, y: 3.5, z: -10}
+  m_LocalPosition: {x: 7.594592, y: 3.5, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1131,6 +1133,65 @@ Transform:
   - {fileID: 1025332879}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &699214050
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 699214053}
+  - component: {fileID: 699214052}
+  - component: {fileID: 699214051}
+  m_Layer: 0
+  m_Name: FeelSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &699214051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 699214050}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7389b74c5cfcf74c9844da8a2923598, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Code.Presentation::Code.Presentation.FeelWiring
+--- !u!114 &699214052
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 699214050}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a195ee87af20bfb4a8a2cac4a2cd28a3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Framework.Feel::Framework.Feel.FeelPlayer
+  _camera: {fileID: 519420031}
+  _audioSource: {fileID: 0}
+--- !u!4 &699214053
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 699214050}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &709620877
 GameObject:
   m_ObjectHideFlags: 0
@@ -1372,7 +1433,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &800152739
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1850,7 +1911,7 @@ Transform:
   m_GameObject: {fileID: 1025332876}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 7.2836237, y: 3.5, z: -10}
+  m_LocalPosition: {x: 7.594592, y: 3.5, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2671,6 +2732,10 @@ PrefabInstance:
       propertyPath: '_selectedSkins.Array.data[1]'
       value: Bottom/Bottom_03
       objectReference: {fileID: 0}
+    - target: {fileID: 8387442645170730343, guid: b298d2224f1963642bb02b0804be53b3, type: 3}
+      propertyPath: _smokeVfxPrefab
+      value: 
+      objectReference: {fileID: 19885278, guid: 7c99a7f30bbb5e94dbcf792abe64a0a0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2696,3 +2761,4 @@ SceneRoots:
   - {fileID: 67414998}
   - {fileID: 424250568}
   - {fileID: 782303869}
+  - {fileID: 699214053}

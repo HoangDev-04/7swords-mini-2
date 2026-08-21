@@ -6,6 +6,9 @@
         "Code.Application",
         "Code.Infrastructure",
         "Code.Presentation",
+        "Framework.Domain",
+        "Framework.Feel",
+        "Framework.Infrastructure",
         "Reflex"
     ],
     "includePlatforms": [],

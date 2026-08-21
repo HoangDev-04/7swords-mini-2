@@ -4,6 +4,7 @@
     "references": [
         "Code.Domain",
         "Code.Application",
+        "Code.Infrastructure",
         "Unity.InputSystem",
         "Reflex",
         "spine-unity",
@@ -12,6 +13,8 @@
         "Sirenix.OdinInspector.Modules.UnityMathematics",
         "UniTask",
         "Framework.Domain",
+        "Framework.Feel",
+        "Framework.Infrastructure",
         "Framework.Presentation",
         "Loxodon.Framework",
         "Unity.TextMeshPro"

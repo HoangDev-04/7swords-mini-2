@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using Code.Domain.Events;
 using Code.Presentation.Run;
+using Code.Presentation.VFX;
 using Framework.Domain.Contracts;
 using Reflex.Attributes;
 using UnityEngine;
@@ -17,13 +18,12 @@ namespace Code.Presentation.Soldier
 
         [SerializeField] private Soldier _soldierPrefab = null!;
         [SerializeField] private InputActionReference _jumpAction = null!;
+        [SerializeField] private ParticleSystem? _smokeVfxPrefab;
 
         private readonly List<Soldier> _troops = new();
         private IDisposable? _runStartedSubscription;
         private bool _running;
         private bool _wiped;
-        private float _cooldownTimer;
-        private int _batchCount;
 
         public static event Action<int>? TroopCountChanged;
         public static event Action? SquadWiped;
@@ -56,7 +56,14 @@ namespace Code.Presentation.Soldier
 
         public void KillFromHazard()
         {
-            FindAnchor()?.Die(_config.DieDuration);
+            Soldier? anchor = FindAnchor();
+            if (anchor == null)
+            {
+                return;
+            }
+
+            _eventBus.Publish(new HitLanded(anchor.transform.position, anchor.gameObject));
+            anchor.Die(_config.DieDuration);
         }
 
         private void StartRunning()
@@ -80,7 +87,7 @@ namespace Code.Presentation.Soldier
             foreach (Soldier troop in _troops)
             {
                 SoldierRunner? runner = troop.GetComponent<SoldierRunner>();
-                if (runner == null || runner.IsChasing)
+                if (runner == null)
                 {
                     continue;
                 }
@@ -108,7 +115,7 @@ namespace Code.Presentation.Soldier
             foreach (Soldier troop in _troops)
             {
                 SoldierRunner? runner = troop.GetComponent<SoldierRunner>();
-                if (runner == null || runner.IsChasing)
+                if (runner == null)
                 {
                     continue;
                 }
@@ -133,42 +140,15 @@ namespace Code.Presentation.Soldier
             }
         }
 
-        private void Update()
+        public void TryPickUp(Soldier soldier)
         {
-            _cooldownTimer -= Time.deltaTime;
-            if (_cooldownTimer > 0f)
+            if (!soldier.IsIdle)
             {
                 return;
             }
 
-            float radiusSq = _config.PickupRadius * _config.PickupRadius;
-            _batchCount = 0;
-            for (int i = Soldier.Idle.Count - 1; i >= 0; i--)
-            {
-                if (_batchCount >= _config.MaxPickupPerBatch)
-                {
-                    break;
-                }
-
-                Soldier soldier = Soldier.Idle[i];
-                foreach (Soldier troop in _troops)
-                {
-                    if (Vector2.SqrMagnitude(soldier.transform.position - troop.transform.position) > radiusSq)
-                    {
-                        continue;
-                    }
-
-                    soldier.PickUp();
-                    AddToSquad(soldier, false);
-                    _batchCount++;
-                    break;
-                }
-            }
-
-            if (_batchCount > 0)
-            {
-                _cooldownTimer = _config.PickupCooldown;
-            }
+            soldier.PickUp();
+            AddToSquad(soldier, false);
         }
 
         private void AddToSquad(Soldier soldier, bool isInitial)
@@ -182,23 +162,23 @@ namespace Code.Presentation.Soldier
             }
             body.freezeRotation = true;
 
-            var collider = go.GetComponent<Collider2D>();
+            var collider = go.GetComponent<BoxCollider2D>();
             if (collider == null)
             {
-                var box = go.AddComponent<BoxCollider2D>();
-                box.size = _config.ColliderSize;
-                box.offset = new Vector2(0f, _config.ColliderSize.y * 0.5f - _config.GroundOffset);
-                collider = box;
+                collider = go.AddComponent<BoxCollider2D>();
+                collider.size = _config.ColliderSize;
+                collider.offset = new Vector2(0f, _config.ColliderSize.y * 0.5f - _config.GroundOffset);
+                collider.edgeRadius = 0.05f;
             }
+            collider.isTrigger = false;
 
             Transform head = Head ?? soldier.transform;
-            Vector2 formationTarget = new Vector2(
-                head.position.x + _config.ClusterOffsets[_troops.Count % _config.ClusterOffsets.Length].x,
-                head.position.y);
+            bool hasGround = TryGroundAt(SpawnXFor(), soldier.transform.position.y, out Vector2 groundedTarget);
+
+            go.GetComponent<TroopPickupTrigger>().Init(this);
 
             var runner = go.GetComponent<SoldierRunner>() ?? go.AddComponent<SoldierRunner>();
             runner.Fell += OnTroopFell;
-            runner.ChaseCompleted += RefreshFormation;
             soldier.Died += OnSoldierDied;
 
             foreach (Soldier troop in _troops)
@@ -228,9 +208,23 @@ namespace Code.Presentation.Soldier
                 runner.StartRunning();
             }
 
-            if (!isInitial)
+            if (!isInitial && hasGround)
             {
-                runner.StartChase(formationTarget);
+                go.transform.position = groundedTarget;
+                body.position = groundedTarget;
+            }
+
+            if (!isInitial && _smokeVfxPrefab != null)
+            {
+                Vector2 vfxSpawnPos = (Vector2)go.transform.position + new Vector2(0, _config.VisualOffsetY);
+                ParticleSystem smokeVfx = Instantiate(_smokeVfxPrefab, vfxSpawnPos, Quaternion.identity);
+                ParticleSystem.MainModule main = smokeVfx.main;
+                main.stopAction = ParticleSystemStopAction.Callback;
+                smokeVfx.Play();
+
+                PooledParticle pooledParticle = smokeVfx.GetComponent<PooledParticle>()
+                    ?? smokeVfx.gameObject.AddComponent<PooledParticle>();
+                pooledParticle.SetReleaseCallback(_ => Destroy(smokeVfx.gameObject));
             }
 
             RefreshFormation();
@@ -244,13 +238,21 @@ namespace Code.Presentation.Soldier
 
         private void OnSoldierDied(Soldier soldier)
         {
+            TroopPickupTrigger? trigger = soldier.GetComponent<TroopPickupTrigger>();
+            if (trigger != null)
+            {
+                trigger.enabled = false;
+            }
+
             _troops.Remove(soldier);
             TroopCountChanged?.Invoke(_troops.Count);
+            _eventBus.Publish(new SoldierLost(soldier.transform.position, soldier.gameObject));
             if (_troops.Count == 0)
             {
                 if (!_wiped)
                 {
                     _wiped = true;
+                    _eventBus.Publish(new SquadWipe());
                     SquadWiped?.Invoke();
                 }
                 return;
@@ -279,7 +281,7 @@ namespace Code.Presentation.Soldier
                 runner.SetHead(anchor.transform);
                 runner.SetFormationIndex(i);
                 runner.SetClusterOffsetX(
-                    troop == anchor || runner.IsChasing || i == 0
+                    troop == anchor || i == 0
                         ? 0f
                         : _config.ClusterOffsets[(i - 1) % _config.ClusterOffsets.Length].x);
 
@@ -300,24 +302,27 @@ namespace Code.Presentation.Soldier
             }
         }
 
+        private const float GroundProbeDistance = 2f;
+        private const float GroundProbeLift = 0.5f;
+        private static readonly LayerMask GroundLayerMask = 1 << 3;
+
+        private float SpawnXFor()
+        {
+            Transform head = Head ?? transform;
+            return head.position.x + _config.ClusterOffsets[_troops.Count % _config.ClusterOffsets.Length].x;
+        }
+
+        private static bool TryGroundAt(float spawnX, float referenceY, out Vector2 grounded)
+        {
+            Vector2 origin = new Vector2(spawnX, referenceY + GroundProbeLift);
+            RaycastHit2D hit = Physics2D.Raycast(origin, Vector2.down, GroundProbeDistance, GroundLayerMask);
+            grounded = hit.collider != null ? hit.point : origin;
+            return hit.collider != null;
+        }
+
         private Soldier? FindAnchor()
         {
-            Soldier? anchor = null;
-            foreach (Soldier troop in _troops)
-            {
-                SoldierRunner? runner = troop.GetComponent<SoldierRunner>();
-                if (runner != null && runner.IsChasing)
-                {
-                    continue;
-                }
-
-                if (anchor == null || troop.transform.position.x > anchor.transform.position.x)
-                {
-                    anchor = troop;
-                }
-            }
-
-            return anchor;
+            return _troops.Count > 0 ? _troops[0] : null;
         }
     }
 }

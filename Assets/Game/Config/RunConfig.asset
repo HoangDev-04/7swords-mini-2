@@ -13,11 +13,10 @@ MonoBehaviour:
   m_Name: RunConfig
   m_EditorClassIdentifier: Code.Presentation::Code.Presentation.RunConfig
   _runSpeed: 6
-  _jumpHeight: 2
+  _jumpHeight: 2.5
   _jumpHoldTime: 0.15
   _jumpReleaseVelocityMultiplier: 0.5
   _fallGravityMultiplier: 1.5
   _coyoteTime: 0.1
   _jumpBufferTime: 0.1
-  _mapLength: 240
   _timerSeconds: 60
