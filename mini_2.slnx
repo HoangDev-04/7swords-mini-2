@@ -57,6 +57,7 @@
   <Project Path="Unity.Cinemachine.csproj" />
   <Project Path="Unity.Addressables.DocExampleCode.Editor.Tests.csproj" />
   <Project Path="Unity.VisualScripting.Flow.csproj" />
+  <Project Path="Code.Presentation.csproj" />
   <Project Path="Unity.Splines.Editor.csproj" />
   <Project Path="Unity.PerformanceTesting.csproj" />
   <Project Path="Unity.2D.Tilemap.Extras.Editor.csproj" />
@@ -88,7 +89,6 @@
   <Project Path="Unity.Multiplayer.Center.Common.csproj" />
   <Project Path="Loxodon.Framework.TextMeshPro.csproj" />
   <Project Path="Loxodon.Framework.TextFormatting.csproj" />
-  <Project Path="Code.Presentation.csproj" />
   <Project Path="Loxodon.Framework.Editor.csproj" />
   <Project Path="BakingSheet.Json.csproj" />
   <Project Path="Unity.InputSystem.ForUI.csproj" />

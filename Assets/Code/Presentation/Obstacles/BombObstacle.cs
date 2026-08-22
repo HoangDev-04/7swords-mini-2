@@ -8,7 +8,6 @@ namespace Code.Presentation.Obstacles
     {
         [SerializeField] private float _destroyDelay = 0.1f;
         [SerializeField] private GameObject _explosionVfxPrefab = null!;
-        private const float SoldierDieDuration = 0.3f;
 
         private void OnTriggerEnter2D(Collider2D other)
         {

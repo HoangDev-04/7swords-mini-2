@@ -7,7 +7,6 @@ namespace Code.Presentation.Obstacles
     public sealed class KnifeObstacle : MonoBehaviour
     {
         [SerializeField] private float _rotationSpeed = 360f;
-        private const float SoldierDieDuration = 0.3f;
 
         private void Update()
         {

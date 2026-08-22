@@ -23,6 +23,8 @@ namespace Code.Presentation.Animation
         [Button("Apply Skins")]
         public void Apply()
         {
+            if (_skeleton == null)
+                _skeleton = GetComponent<SkeletonAnimation>();
             if (_skeleton == null) return;
             if (!_skeleton.valid)
                 _skeleton.Initialize(false);

@@ -2,6 +2,7 @@ using Framework.Infrastructure.Pooling;
 using Cysharp.Threading.Tasks;
 using LitMotion;
 using Reflex.Attributes;
+using Unity.Cinemachine;
 using UnityEngine;
 
 namespace Framework.Feel
@@ -10,29 +11,10 @@ namespace Framework.Feel
     {
         [Inject] private PoolService _poolService = null!;
 
-        [SerializeField] private Camera _camera = null!;
         [SerializeField] private AudioSource _audioSource = null!;
+        [SerializeField] private CinemachineImpulseSource _impulseSource = null!;
 
         private float _previousTimeScale = 1f;
-        private Transform _shakeTarget;
-        private Vector3 _shakeBasePosition;
-
-        private void Awake()
-        {
-            if (_camera == null)
-            {
-                _camera = Camera.main;
-            }
-
-            if (_camera != null)
-            {
-                var brainDriven = _camera.GetComponent("CinemachineBrain") != null;
-                _shakeTarget = brainDriven && _camera.transform.parent != null
-                    ? _camera.transform.parent
-                    : _camera.transform;
-                _shakeBasePosition = _shakeTarget.localPosition;
-            }
-        }
 
         public void PlayStep(EffectStep step, FeelContext context)
         {
@@ -72,25 +54,15 @@ namespace Framework.Feel
 
         private void ScreenShake(ScreenShakeStep step, float intensity)
         {
-            if (_shakeTarget == null)
+            if (_impulseSource == null)
             {
                 return;
             }
 
-            var strength = step.Strength * intensity;
-            LMotion.Create(0f, 1f, step.Duration)
-                .WithEase(Ease.OutQuad)
-                .WithScheduler(MotionScheduler.UpdateIgnoreTimeScale)
-                .Bind(elapsed =>
-                {
-                    var decay = 1f - elapsed;
-                    var offset = new Vector3(
-                        (Mathf.PerlinNoise(Time.unscaledTime * step.Frequency, 0f) - 0.5f) * 2f,
-                        (Mathf.PerlinNoise(0f, Time.unscaledTime * step.Frequency) - 0.5f) * 2f,
-                        0f) * strength * decay;
-                    _shakeTarget.localPosition = _shakeBasePosition + offset;
-                })
-                .AddTo(this);
+            _impulseSource.DefaultVelocity = new Vector3(1f, 0.5f, 0f) * (step.Strength * intensity);
+            _impulseSource.ImpulseDefinition.TimeEnvelope.SustainTime = 0f;
+            _impulseSource.ImpulseDefinition.TimeEnvelope.DecayTime = step.Duration;
+            _impulseSource.GenerateImpulse();
         }
 
         private void HitFlash(HitFlashStep step, GameObject target)

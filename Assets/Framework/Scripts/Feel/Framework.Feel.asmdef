@@ -6,7 +6,8 @@
         "UniTask",
         "LitMotion",
         "Framework.Infrastructure",
-        "Reflex"
+        "Reflex",
+        "Unity.Cinemachine"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

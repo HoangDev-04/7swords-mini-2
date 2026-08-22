@@ -1,3 +1,4 @@
+using Cysharp.Threading.Tasks;
 using Framework.Domain.Contracts;
 using Framework.Presentation.Mvvm;
 using Loxodon.Framework.Commands;
@@ -29,6 +30,12 @@ namespace Code.Presentation.UI
 
         public ICommand RestartCommand { get; }
 
+        [UnityEngine.RuntimeInitializeOnLoadMethod(UnityEngine.RuntimeInitializeLoadType.BeforeSceneLoad)]
+        private static void ResetTimeScale()
+        {
+            UnityEngine.Time.timeScale = 1f;
+        }
+
         public void ShowWin()
         {
             Title = "YOU WIN";
@@ -48,6 +55,15 @@ namespace Code.Presentation.UI
                 return;
             }
 
+            ShowAfterDelay().Forget();
+        }
+
+        private async Cysharp.Threading.Tasks.UniTaskVoid ShowAfterDelay()
+        {
+            await Cysharp.Threading.Tasks.UniTask.Delay(
+                System.TimeSpan.FromSeconds(Code.Application.Constants.END_DELAY_SECONDS),
+                Cysharp.Threading.Tasks.DelayType.UnscaledDeltaTime);
+
             IsVisible = true;
             UnityEngine.Time.timeScale = 0f;
         }
@@ -55,7 +71,8 @@ namespace Code.Presentation.UI
         private void Restart()
         {
             UnityEngine.Time.timeScale = 1f;
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            int sceneIndex = SceneManager.GetActiveScene().buildIndex;
+            ScreenFader.FadeOutIn(() => SceneManager.LoadSceneAsync(sceneIndex).ToUniTask()).Forget();
         }
     }
 }

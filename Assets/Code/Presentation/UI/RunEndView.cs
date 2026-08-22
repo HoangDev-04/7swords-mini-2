@@ -35,6 +35,7 @@ namespace Code.Presentation.UI
 
             _timer.TimeUp += OnTimeUp;
             SoldierSquad.SquadWiped += OnSquadWiped;
+            SoldierSquad.LeadDied += OnLeadDied;
         }
 
         protected override void OnDestroy()
@@ -45,6 +46,7 @@ namespace Code.Presentation.UI
             }
 
             SoldierSquad.SquadWiped -= OnSquadWiped;
+            SoldierSquad.LeadDied -= OnLeadDied;
             base.OnDestroy();
         }
 
@@ -54,6 +56,11 @@ namespace Code.Presentation.UI
         }
 
         private void OnSquadWiped()
+        {
+            _viewModel.ShowLose();
+        }
+
+        private void OnLeadDied()
         {
             _viewModel.ShowLose();
         }

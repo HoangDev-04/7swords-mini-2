@@ -28,6 +28,6 @@ MonoBehaviour:
       type: {class: ScreenShakeStep, ns: Framework.Feel, asm: Framework.Feel}
       data:
         Delay: 0.05
-        Duration: 0.2
-        Strength: 0.3
+        Duration: 0.4
+        Strength: 0.7
         Frequency: 25

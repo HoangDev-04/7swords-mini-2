@@ -22,5 +22,5 @@ MonoBehaviour:
       data:
         Delay: 0
         Duration: 0.5
-        Strength: 1
+        Strength: 0.7
         Frequency: 35

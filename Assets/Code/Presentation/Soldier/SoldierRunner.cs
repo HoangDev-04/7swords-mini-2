@@ -55,6 +55,18 @@ namespace Code.Presentation.Soldier
             _running = true;
         }
 
+        public void StopRunning()
+        {
+            _running = false;
+            var velocity = _body.linearVelocity;
+            velocity.x = 0f;
+            _body.linearVelocity = velocity;
+            if (_animator != null)
+            {
+                _animator.SetState(AnimState.Idle);
+            }
+        }
+
         public void SetHead(Transform head)
         {
             _head = head;

@@ -109,10 +109,10 @@ namespace Code.Presentation.Soldier
                     UnityEngine.Random.Range(_blastUpward.x, _blastUpward.y));
             }
 
-            var col = GetComponent<Collider2D>();
-            if (col != null)
+            var collider = GetComponent<BoxCollider2D>();
+            if (collider != null)
             {
-                col.enabled = false;
+                collider.enabled = false;
             }
 
             StartCoroutine(CorpseFallRoutine());
@@ -165,10 +165,10 @@ namespace Code.Presentation.Soldier
                 body.angularVelocity = 0f;
             }
 
-            var col = GetComponent<Collider2D>();
-            if (col != null)
+            var collider = GetComponent<BoxCollider2D>();
+            if (collider != null)
             {
-                col.enabled = true;
+                collider.enabled = true;
             }
         }
 

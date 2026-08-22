@@ -17,6 +17,7 @@ namespace Code.Presentation.Soldier
         [Inject] private IEventBus _eventBus = null!;
 
         [SerializeField] private Soldier _soldierPrefab = null!;
+        [SerializeField] private Soldier? _leadPrefab;
         [SerializeField] private InputActionReference _jumpAction = null!;
         [SerializeField] private ParticleSystem? _smokeVfxPrefab;
 
@@ -24,16 +25,18 @@ namespace Code.Presentation.Soldier
         private IDisposable? _runStartedSubscription;
         private bool _running;
         private bool _wiped;
+        private Soldier? _lead;
 
-        public static event Action<int>? TroopCountChanged;
         public static event Action? SquadWiped;
+        public static event Action? LeadDied;
+
 
         public int Count => _troops.Count;
         public Transform? Head => FindAnchor()?.transform;
 
         private void Awake()
         {
-            Soldier soldier = Instantiate(_soldierPrefab, transform.position, Quaternion.Euler(0f, -180f, 0f));
+            Soldier soldier = Instantiate(_leadPrefab != null ? _leadPrefab : _soldierPrefab, transform.position, Quaternion.Euler(0f, -180f, 0f));
             soldier.PickUp();
             AddToSquad(soldier, true);
         }
@@ -173,7 +176,7 @@ namespace Code.Presentation.Soldier
             collider.isTrigger = false;
 
             Transform head = Head ?? soldier.transform;
-            bool hasGround = TryGroundAt(SpawnXFor(), soldier.transform.position.y, out Vector2 groundedTarget);
+            bool hasGround = TryFindSpawnGround(soldier.transform.position.y, head, out Vector2 groundedTarget);
 
             go.GetComponent<TroopPickupTrigger>().Init(this);
 
@@ -183,7 +186,7 @@ namespace Code.Presentation.Soldier
 
             foreach (Soldier troop in _troops)
             {
-                Collider2D? other = troop.GetComponent<Collider2D>();
+                BoxCollider2D? other = troop.GetComponent<BoxCollider2D>();
                 if (other != null)
                 {
                     Physics2D.IgnoreCollision(collider, other, true);
@@ -191,6 +194,11 @@ namespace Code.Presentation.Soldier
             }
 
             _troops.Add(soldier);
+
+            if (isInitial)
+            {
+                _lead = soldier;
+            }
 
             runner.Activate(
                 _runConfig.RunSpeed,
@@ -228,7 +236,7 @@ namespace Code.Presentation.Soldier
             }
 
             RefreshFormation();
-            TroopCountChanged?.Invoke(_troops.Count);
+            _eventBus.Publish(new TroopCountChanged(_troops.Count));
         }
 
         private void OnTroopFell(SoldierRunner runner)
@@ -245,8 +253,16 @@ namespace Code.Presentation.Soldier
             }
 
             _troops.Remove(soldier);
-            TroopCountChanged?.Invoke(_troops.Count);
+            _eventBus.Publish(new TroopCountChanged(_troops.Count));
             _eventBus.Publish(new SoldierLost(soldier.transform.position, soldier.gameObject));
+            if (soldier == _lead)
+            {
+                foreach (Soldier troop in _troops)
+                {
+                    troop.GetComponent<SoldierRunner>()?.StopRunning();
+                }
+                LeadDied?.Invoke();
+            }
             if (_troops.Count == 0)
             {
                 if (!_wiped)
@@ -285,7 +301,7 @@ namespace Code.Presentation.Soldier
                         ? 0f
                         : _config.ClusterOffsets[(i - 1) % _config.ClusterOffsets.Length].x);
 
-                Collider2D? collider = troop.GetComponent<Collider2D>();
+                BoxCollider2D? collider = troop.GetComponent<BoxCollider2D>();
                 if (collider == null)
                 {
                     continue;
@@ -293,7 +309,7 @@ namespace Code.Presentation.Soldier
 
                 for (int j = i + 1; j < _troops.Count; j++)
                 {
-                    Collider2D? other = _troops[j].GetComponent<Collider2D>();
+                    BoxCollider2D? other = _troops[j].GetComponent<BoxCollider2D>();
                     if (other != null)
                     {
                         Physics2D.IgnoreCollision(collider, other, true);
@@ -310,6 +326,31 @@ namespace Code.Presentation.Soldier
         {
             Transform head = Head ?? transform;
             return head.position.x + _config.ClusterOffsets[_troops.Count % _config.ClusterOffsets.Length].x;
+        }
+
+        private const float GroundScanStep = 0.25f;
+
+        private bool TryFindSpawnGround(float referenceY, Transform head, out Vector2 grounded)
+        {
+            float spawnX = SpawnXFor();
+            float headX = head.position.x;
+            float step = GroundScanStep * Mathf.Sign(headX - spawnX);
+
+            for (float x = spawnX; step == 0f || (step > 0f ? x <= headX : x >= headX); x += step)
+            {
+                if (TryGroundAt(x, referenceY, out grounded))
+                {
+                    return true;
+                }
+
+                if (step == 0f)
+                {
+                    break;
+                }
+            }
+
+            grounded = head.position;
+            return true;
         }
 
         private static bool TryGroundAt(float spawnX, float referenceY, out Vector2 grounded)

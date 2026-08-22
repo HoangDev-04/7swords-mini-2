@@ -42,6 +42,7 @@ namespace Code.Presentation.Soldier
 
         private int SpawnAll(MapPlan plan)
         {
+            Physics2D.SyncTransforms();
             int count = 0;
             foreach (var segment in plan.Segments)
             {
