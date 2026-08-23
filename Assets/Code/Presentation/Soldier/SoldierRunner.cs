@@ -127,7 +127,7 @@ namespace Code.Presentation.Soldier
                 return;
             }
 
-            if (TimerManager.Instance != null && (TimerManager.Instance.IsPaused || TimerManager.Instance.IsEnded))
+            if (TimerManager.Instance != null && (TimerManager.Instance.IsPaused || TimerManager.Instance.IsEnded || TimerManager.Instance.IsCountingDown))
             {
                 var idleVel = _body.linearVelocity;
                 idleVel.x = 0f;

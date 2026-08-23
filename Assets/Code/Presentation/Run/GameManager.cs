@@ -1,4 +1,5 @@
 using System;
+using Code.Application;
 using Code.Domain.Events;
 using Code.Presentation.Map;
 using Code.Presentation.Soldier;
@@ -33,7 +34,7 @@ namespace Code.Presentation.Run
 
         private void OnEnable()
         {
-            _gameplayMap = _gameplayActions.FindActionMap("Player", throwIfNotFound: false);
+            _gameplayMap = _gameplayActions.FindActionMap(Constants.INPUT_MAP_PLAYER, throwIfNotFound: false);
             _runTimer = FindFirstObjectByType<RunTimer>();
             _runTimer.TimeUp += EndRun;
             SoldierSquad.SquadWiped += EndRun;
@@ -67,7 +68,7 @@ namespace Code.Presentation.Run
 
         private void OnPauseToggleRequested()
         {
-            if (_runState == RunState.Ended)
+            if (_runState == RunState.Ended || _timerManager.IsCountingDown)
             {
                 return;
             }
@@ -75,6 +76,28 @@ namespace Code.Presentation.Run
             _isPaused = !_isPaused;
             ApplyPauseSideEffects(_isPaused);
             _eventBus.Publish(new PauseStateChanged(_isPaused));
+        }
+
+        public void SetCountdownLock(bool locked)
+        {
+            if (_gameplayMap == null)
+            {
+                _gameplayMap = _gameplayActions.FindActionMap(Constants.INPUT_MAP_PLAYER, throwIfNotFound: false);
+            }
+
+            if (_gameplayMap == null)
+            {
+                return;
+            }
+
+            if (locked)
+            {
+                _gameplayMap.Disable();
+            }
+            else if (!_isPaused)
+            {
+                _gameplayMap.Enable();
+            }
         }
 
         private void ApplyPauseSideEffects(bool paused)
@@ -114,7 +137,15 @@ namespace Code.Presentation.Run
             _runState = RunState.Running;
             _timerManager.ResetRun();
             ApplyPauseSideEffects(false);
-            _eventBus.Publish(new RunStarted());
+            var session = FindFirstObjectByType<RunSession>();
+            if (session != null)
+            {
+                session.StartRun();
+            }
+            else
+            {
+                _eventBus.Publish(new RunStarted());
+            }
         }
     }
 }

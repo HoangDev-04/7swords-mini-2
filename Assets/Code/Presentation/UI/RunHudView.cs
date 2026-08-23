@@ -1,4 +1,5 @@
 using Code.Presentation.Run;
+using LitMotion;
 using Loxodon.Framework.Binding;
 using Loxodon.Framework.Binding.Builder;
 using Loxodon.Framework.Views;
@@ -16,6 +17,9 @@ namespace Code.Presentation.UI
 
         public TMP_Text timerLabel = null!;
         public TMP_Text soldierLabel = null!;
+        public TMP_Text countdownLabel = null!;
+
+        private MotionHandle _countdownHandle;
 
         protected override void Start()
         {
@@ -31,6 +35,11 @@ namespace Code.Presentation.UI
             {
                 _viewModel.SoldierText = "Soldiers: " + squad.Count;
             }
+
+            if (countdownLabel != null)
+            {
+                countdownLabel.gameObject.SetActive(false);
+            }
         }
 
         private void Update()
@@ -38,8 +47,35 @@ namespace Code.Presentation.UI
             _viewModel.TimeText = Mathf.CeilToInt(_timer.Remaining).ToString() + " seconds";
         }
 
+        public void ShowCountdown(string text)
+        {
+            if (countdownLabel == null)
+            {
+                return;
+            }
+
+            _countdownHandle.TryCancel();
+            countdownLabel.text = text;
+            countdownLabel.gameObject.SetActive(true);
+            countdownLabel.rectTransform.localScale = Vector3.one * 0.8f;
+            _countdownHandle = LMotion.Create(0.8f, 1f, 0.25f)
+                .WithEase(Ease.OutBack)
+                .Bind(x => countdownLabel.rectTransform.localScale = Vector3.one * x)
+                .AddTo(gameObject);
+        }
+
+        public void HideCountdown()
+        {
+            _countdownHandle.TryCancel();
+            if (countdownLabel != null)
+            {
+                countdownLabel.gameObject.SetActive(false);
+            }
+        }
+
         protected override void OnDestroy()
         {
+            _countdownHandle.TryCancel();
             _viewModel?.Dispose();
             base.OnDestroy();
         }

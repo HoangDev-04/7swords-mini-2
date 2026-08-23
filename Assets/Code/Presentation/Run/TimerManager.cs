@@ -21,8 +21,14 @@ namespace Code.Presentation.Run
 
         public bool IsPaused { get; private set; }
         public bool IsEnded { get; private set; }
+        public bool IsCountingDown { get; private set; }
 
-        public float DeltaTime => (IsPaused || IsEnded) ? 0f : Time.deltaTime;
+        public float DeltaTime => (IsPaused || IsEnded || IsCountingDown) ? 0f : Time.deltaTime;
+
+        public void SetCountingDown(bool value)
+        {
+            IsCountingDown = value;
+        }
         public float UnscaledDelta => Time.unscaledDeltaTime;
 
         public event Action<bool> PausedChanged;
