@@ -5,7 +5,7 @@ namespace Code.Presentation.Run
     [CreateAssetMenu(fileName = "RunConfig", menuName = "Minigame/Run Config")]
     public sealed class RunConfig : ScriptableObject
     {
-        private const float MapBufferSeconds = 5f;
+        private const float MapBufferSeconds = 0.2f;
 
         [Header("Movement")]
         [SerializeField] private float _runSpeed = 6f;

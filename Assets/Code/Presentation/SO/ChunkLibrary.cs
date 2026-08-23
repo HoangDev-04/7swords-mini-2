@@ -17,8 +17,12 @@ namespace Code.Presentation.SO
         [SerializeField] private GroundChunkEntry[] _grounds = Array.Empty<GroundChunkEntry>();
         [SerializeField] private GameObject[] _obstaclePool = Array.Empty<GameObject>();
         [SerializeField] private GameObject _cleanZoneChunk = null!;
+        [SerializeField] private float _soldierGapMargin = 5f;
+        [SerializeField] private float _obstacleGapMargin = 1.5f;
 
         public IReadOnlyList<GameObject> ObstaclePool => _obstaclePool;
+        public float SoldierGapMargin => _soldierGapMargin;
+        public float ObstacleGapMargin => _obstacleGapMargin;
 
         public IEnumerable<GameObject> GroundPrefabs
         {

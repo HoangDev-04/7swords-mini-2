@@ -170,7 +170,8 @@ namespace Code.Domain
 
         private ChunkDef PickGround(ref string lastId, ref int repeats, float x)
         {
-            if (x < _config.CleanStart && !string.IsNullOrEmpty(_config.CleanZoneChunkId))
+            bool inCleanZone = x < _config.CleanStart || x >= _mapLength - _config.CleanEnd;
+            if (inCleanZone && !string.IsNullOrEmpty(_config.CleanZoneChunkId))
             {
                 foreach (var ground in _pool.Grounds)
                 {

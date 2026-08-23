@@ -16,5 +16,6 @@ MonoBehaviour:
   _gapJumpFactor: 0.8
   _obstacleDensityEarly: 0.27916667
   _obstacleDensityLate: 0.35
-  _cleanStart: 50
-  _cleanEnd: 40
+  _minObstacleChunkLength: 8
+  _cleanStart: 30
+  _cleanEnd: 30

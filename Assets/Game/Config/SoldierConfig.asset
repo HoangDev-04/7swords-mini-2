@@ -12,10 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a09b1ef935818cf45a8fa5b179a04722, type: 3}
   m_Name: SoldierConfig
   m_EditorClassIdentifier: Code.Presentation::Code.Presentation.SoldierConfig
-  _spacing: 20
+  _spacing: 15
   _troopSpacing: 0.45
-  _clusterRadius: 1
-  _pickupRadius: 1.2
   _fallDeathY: -1.5
   _renderCap: 100
   _dieDuration: 0.4

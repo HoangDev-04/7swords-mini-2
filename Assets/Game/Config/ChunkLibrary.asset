@@ -18,5 +18,6 @@ MonoBehaviour:
   - Prefab: {fileID: 4787361247351069916, guid: 694d8392fff171b488289d316884510d, type: 3}
   _obstaclePool:
   - {fileID: 1138750711472595819, guid: 52abc5614e4814245800e83db49d81a6, type: 3}
-  - {fileID: 720299756017102521, guid: 6a760745a79a62441b2673782ba09837, type: 3}
   _cleanZoneChunk: {fileID: 4787361247351069916, guid: 694d8392fff171b488289d316884510d, type: 3}
+  _soldierGapMargin: 5
+  _obstacleGapMargin: 3

@@ -102,8 +102,27 @@ namespace Code.Presentation.Map
         {
             foreach (float slotX in plan.ObstacleSlots)
             {
+                if (IsNearGap(slotX, plan))
+                {
+                    continue;
+                }
+
                 SpawnObstacle(library, slotX);
             }
+        }
+
+        private bool IsNearGap(float x, MapPlan plan)
+        {
+            foreach (var segment in plan.Segments)
+            {
+                if (Mathf.Abs(x - segment.Start) < _mapConfig.ChunkLibrary.ObstacleGapMargin ||
+                    Mathf.Abs(x - segment.End) < _mapConfig.ChunkLibrary.ObstacleGapMargin)
+                {
+                    return true;
+                }
+            }
+
+            return false;
         }
 
         private void SpawnObstacle(ChunkLibrary library, float x)

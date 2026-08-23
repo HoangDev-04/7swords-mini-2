@@ -150,6 +150,11 @@ namespace Code.Presentation.Soldier
                 return;
             }
 
+            if (!TryFindSpawnGround(soldier.transform.position.y, Head ?? soldier.transform, out _))
+            {
+                return;
+            }
+
             soldier.PickUp();
             AddToSquad(soldier, false);
         }
@@ -165,13 +170,13 @@ namespace Code.Presentation.Soldier
             }
             body.freezeRotation = true;
 
-            var collider = go.GetComponent<BoxCollider2D>();
+            var collider = go.GetComponent<CapsuleCollider2D>();
             if (collider == null)
             {
-                collider = go.AddComponent<BoxCollider2D>();
+                collider = go.AddComponent<CapsuleCollider2D>();
+                collider.direction = CapsuleDirection2D.Vertical;
                 collider.size = _config.ColliderSize;
                 collider.offset = new Vector2(0f, _config.ColliderSize.y * 0.5f - _config.GroundOffset);
-                collider.edgeRadius = 0.05f;
             }
             collider.isTrigger = false;
 
@@ -301,7 +306,7 @@ namespace Code.Presentation.Soldier
                         ? 0f
                         : _config.ClusterOffsets[(i - 1) % _config.ClusterOffsets.Length].x);
 
-                BoxCollider2D? collider = troop.GetComponent<BoxCollider2D>();
+                CapsuleCollider2D? collider = troop.GetComponent<CapsuleCollider2D>();
                 if (collider == null)
                 {
                     continue;
@@ -309,7 +314,7 @@ namespace Code.Presentation.Soldier
 
                 for (int j = i + 1; j < _troops.Count; j++)
                 {
-                    BoxCollider2D? other = _troops[j].GetComponent<BoxCollider2D>();
+                    CapsuleCollider2D? other = _troops[j].GetComponent<CapsuleCollider2D>();
                     if (other != null)
                     {
                         Physics2D.IgnoreCollision(collider, other, true);
@@ -349,8 +354,8 @@ namespace Code.Presentation.Soldier
                 }
             }
 
-            grounded = head.position;
-            return true;
+            grounded = default;
+            return false;
         }
 
         private static bool TryGroundAt(float spawnX, float referenceY, out Vector2 grounded)

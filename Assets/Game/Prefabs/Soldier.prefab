@@ -10,8 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1908552163463274744}
   - component: {fileID: 8084579166929174773}
-  - component: {fileID: 7249291737365759922}
   - component: {fileID: 8194856673426529647}
+  - component: {fileID: 6355402290487415578}
   m_Layer: 0
   m_Name: Soldier
   m_TagString: Untagged
@@ -53,8 +53,20 @@ MonoBehaviour:
   _blastHorizontal: {x: -2, y: 2}
   _killY: -15
   _corpseTimeout: 5
---- !u!58 &7249291737365759922
-CircleCollider2D:
+--- !u!114 &8194856673426529647
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2840533289852052645}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9681a3c65f1a41a449ba18ea66e982f1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Code.Presentation::Code.Presentation.Soldier.TroopPickupTrigger
+--- !u!70 &6355402290487415578
+CapsuleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -83,24 +95,13 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 1.2}
-  m_Radius: 1.2
---- !u!114 &8194856673426529647
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2840533289852052645}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9681a3c65f1a41a449ba18ea66e982f1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Code.Presentation::Code.Presentation.Soldier.TroopPickupTrigger
+  m_Offset: {x: 0.02901107, y: 1.0001152}
+  m_Size: {x: 0.6611725, y: 2.0074077}
+  m_Direction: 0
 --- !u!1 &5008591087372826506
 GameObject:
   m_ObjectHideFlags: 0

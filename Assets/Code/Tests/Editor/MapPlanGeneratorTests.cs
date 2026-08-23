@@ -77,6 +77,28 @@ namespace Code.Tests.Editor
         }
 
         [Test]
+        public void CleanEnd_UsesCleanZoneChunk()
+        {
+            const string cleanChunkId = "Ground_S";
+            var parameters = new MapGenParams
+            {
+                CleanStart = 15f,
+                CleanEnd = 20f,
+                CleanZoneChunkId = cleanChunkId
+            };
+            var plan = new MapPlanGenerator(42, MaxJump, MapLength, parameters, BuildPool()).Generate();
+            float cleanEndStart = MapLength - parameters.CleanEnd;
+
+            foreach (var chunk in plan.Chunks)
+            {
+                if (!chunk.IsGap && chunk.X >= cleanEndStart)
+                {
+                    Assert.AreEqual(cleanChunkId, chunk.ChunkId, $"chunk at {chunk.X} should use the clean zone chunk");
+                }
+            }
+        }
+
+        [Test]
         public void ThreeSeeds_ProduceDifferentGapWidths()
         {
             var widths = new HashSet<float>();

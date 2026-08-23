@@ -1,6 +1,7 @@
 using Code.Domain;
 using Code.Presentation.Map;
 using Code.Presentation.Run;
+using Code.Presentation.SO;
 using Reflex.Attributes;
 using UnityEngine;
 
@@ -9,6 +10,7 @@ namespace Code.Presentation.Soldier
     public sealed class SoldierSpawner : MonoBehaviour
     {
         [Inject] private SoldierConfig _config = null!;
+        [Inject] private MapGenerationConfig _mapConfig = null!;
 
         [SerializeField] private GameObject _soldierPrefab = null!;
 
@@ -46,7 +48,7 @@ namespace Code.Presentation.Soldier
             int count = 0;
             foreach (var segment in plan.Segments)
             {
-                for (float x = Mathf.Max(segment.Start + 1f, 3f); x < segment.End - 0.5f; x += _config.Spacing)
+                for (float x = Mathf.Max(segment.Start + _mapConfig.ChunkLibrary.SoldierGapMargin, 3f); x < segment.End - _mapConfig.ChunkLibrary.SoldierGapMargin; x += _config.Spacing)
                 {
                     if (OverlapsSlot(x, plan))
                     {

@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: df8bd4fbbcb030541bb20115436bab83, type: 3}
   m_Name: RunConfig
   m_EditorClassIdentifier: Code.Presentation::Code.Presentation.RunConfig
-  _runSpeed: 6
+  _runSpeed: 7
   _jumpHeight: 2.5
   _jumpHoldTime: 0.15
   _jumpReleaseVelocityMultiplier: 0.5
   _fallGravityMultiplier: 1.5
-  _coyoteTime: 0.1
-  _jumpBufferTime: 0.1
+  _coyoteTime: 0.15
+  _jumpBufferTime: 0.12
   _timerSeconds: 60

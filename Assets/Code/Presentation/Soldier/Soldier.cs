@@ -109,7 +109,7 @@ namespace Code.Presentation.Soldier
                     UnityEngine.Random.Range(_blastUpward.x, _blastUpward.y));
             }
 
-            var collider = GetComponent<BoxCollider2D>();
+            var collider = GetComponent<CapsuleCollider2D>();
             if (collider != null)
             {
                 collider.enabled = false;
@@ -165,7 +165,7 @@ namespace Code.Presentation.Soldier
                 body.angularVelocity = 0f;
             }
 
-            var collider = GetComponent<BoxCollider2D>();
+            var collider = GetComponent<CapsuleCollider2D>();
             if (collider != null)
             {
                 collider.enabled = true;

@@ -24,6 +24,8 @@ namespace Code.Presentation.Soldier
         private float _jumpPointX = float.MinValue;
         private float _jumpReleasePointX = float.MinValue;
         private float _jumpReleaseVelocityMultiplier;
+        private float _coyoteTime;
+        private float _jumpBufferTime;
         private bool _activated;
         private bool _running;
         private bool _fell;
@@ -42,6 +44,8 @@ namespace Code.Presentation.Soldier
             _head = head;
             _formationIndex = formationIndex;
             _troopSpacing = troopSpacing;
+            _coyoteTime = coyoteTime;
+            _jumpBufferTime = jumpBufferTime;
             _gate = new JumpGate(coyoteTime, jumpBufferTime);
             _body = GetComponent<Rigidbody2D>();
             _collider = GetComponent<Collider2D>();
@@ -52,6 +56,7 @@ namespace Code.Presentation.Soldier
 
         public void StartRunning()
         {
+            _gate = new JumpGate(_coyoteTime, _jumpBufferTime);
             _running = true;
         }
 
