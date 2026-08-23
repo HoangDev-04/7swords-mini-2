@@ -1,5 +1,4 @@
 using Code.Presentation.Run;
-using Framework.Domain.Contracts;
 using Loxodon.Framework.Binding;
 using Loxodon.Framework.Binding.Builder;
 using Loxodon.Framework.Views;
@@ -11,18 +10,15 @@ namespace Code.Presentation.UI
 {
     public sealed class RunHudView : UIView
     {
-        [Inject] private IEventBus _eventBus = null!;
+        [Inject] private RunHudViewModel _viewModel = null!;
 
         [SerializeField] private RunTimer _timer = null!;
 
         public TMP_Text timerLabel = null!;
         public TMP_Text soldierLabel = null!;
 
-        private RunHudViewModel _viewModel = null!;
-
         protected override void Start()
         {
-            _viewModel = new RunHudViewModel(_eventBus);
             this.SetDataContext(_viewModel);
 
             BindingSet<RunHudView, RunHudViewModel> bindingSet = this.CreateBindingSet<RunHudView, RunHudViewModel>();
@@ -40,6 +36,12 @@ namespace Code.Presentation.UI
         private void Update()
         {
             _viewModel.TimeText = Mathf.CeilToInt(_timer.Remaining).ToString() + " seconds";
+        }
+
+        protected override void OnDestroy()
+        {
+            _viewModel?.Dispose();
+            base.OnDestroy();
         }
     }
 }

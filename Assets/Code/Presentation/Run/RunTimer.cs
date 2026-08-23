@@ -10,6 +10,7 @@ namespace Code.Presentation.Run
     {
         [Inject] private RunConfig _config = null!;
         [Inject] private IEventBus _eventBus = null!;
+        [Inject] private TimerManager _timerManager = null!;
 
         private IDisposable? _runStartedSubscription;
         private float _remaining;
@@ -26,7 +27,12 @@ namespace Code.Presentation.Run
 
         private void OnEnable()
         {
-            _runStartedSubscription = _eventBus.Subscribe<RunStarted>(_ => _started = true);
+            _runStartedSubscription = _eventBus.Subscribe<RunStarted>(_ =>
+            {
+                _remaining = _config.TimerSeconds;
+                _started = true;
+                _finished = false;
+            });
         }
 
         private void OnDisable()
@@ -42,7 +48,7 @@ namespace Code.Presentation.Run
                 return;
             }
 
-            _remaining -= Time.deltaTime;
+            _remaining -= _timerManager.DeltaTime;
             if (_remaining > 0f)
             {
                 return;

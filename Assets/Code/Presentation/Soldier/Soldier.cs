@@ -45,11 +45,21 @@ namespace Code.Presentation.Soldier
         {
             EnsureSkeleton();
             ResetCorpseState();
+            TroopPickupTrigger? trigger = GetComponent<TroopPickupTrigger>();
+            if (trigger != null)
+            {
+                trigger.enabled = true;
+            }
             IsIdle = true;
             if (!Idle.Contains(this))
             {
                 Idle.Add(this);
             }
+        }
+
+        private void OnDisable()
+        {
+            Idle.Remove(this);
         }
 
         public void PickUp()
@@ -61,6 +71,21 @@ namespace Code.Presentation.Soldier
 
             IsIdle = false;
             Idle.Remove(this);
+        }
+
+        public void ResetForReuse()
+        {
+            StopAllCoroutines();
+            ResetCorpseState();
+            IsIdle = true;
+            if (!gameObject.activeSelf)
+            {
+                gameObject.SetActive(true);
+            }
+            if (!Idle.Contains(this))
+            {
+                Idle.Add(this);
+            }
         }
 
         public void Die(float duration)

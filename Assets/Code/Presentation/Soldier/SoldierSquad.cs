@@ -4,6 +4,7 @@ using Code.Domain.Events;
 using Code.Presentation.Run;
 using Code.Presentation.VFX;
 using Framework.Domain.Contracts;
+using Framework.Infrastructure.Pooling;
 using Reflex.Attributes;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -15,6 +16,7 @@ namespace Code.Presentation.Soldier
         [Inject] private SoldierConfig _config = null!;
         [Inject] private RunConfig _runConfig = null!;
         [Inject] private IEventBus _eventBus = null!;
+        [Inject] private PoolService _poolService = null!;
 
         [SerializeField] private Soldier _soldierPrefab = null!;
         [SerializeField] private Soldier? _leadPrefab;
@@ -23,6 +25,7 @@ namespace Code.Presentation.Soldier
 
         private readonly List<Soldier> _troops = new();
         private IDisposable? _runStartedSubscription;
+        private Vector3 _startPosition;
         private bool _running;
         private bool _wiped;
         private Soldier? _lead;
@@ -36,7 +39,43 @@ namespace Code.Presentation.Soldier
 
         private void Awake()
         {
-            Soldier soldier = Instantiate(_leadPrefab != null ? _leadPrefab : _soldierPrefab, transform.position, Quaternion.Euler(0f, -180f, 0f));
+            _startPosition = transform.position;
+            CreateLead();
+        }
+
+        public void ResetForReuse()
+        {
+            foreach (Soldier troop in _troops)
+            {
+                if (troop == null)
+                {
+                    continue;
+                }
+
+                SoldierRunner? runner = troop.GetComponent<SoldierRunner>();
+                if (runner != null)
+                {
+                    runner.Fell -= OnTroopFell;
+                    runner.StopRunning();
+                }
+
+                troop.Died -= OnSoldierDied;
+                _poolService.Release(troop.gameObject);
+            }
+
+            _troops.Clear();
+            _lead = null;
+            _running = false;
+            _wiped = false;
+            transform.position = _startPosition;
+            CreateLead();
+            _eventBus.Publish(new TroopCountChanged(_troops.Count));
+        }
+
+        private void CreateLead()
+        {
+            Soldier prefab = _leadPrefab != null ? _leadPrefab : _soldierPrefab;
+            Soldier soldier = _poolService.Get(prefab.gameObject, transform.position, Quaternion.Euler(0f, -180f, 0f)).GetComponent<Soldier>();
             soldier.PickUp();
             AddToSquad(soldier, true);
         }
@@ -221,7 +260,13 @@ namespace Code.Presentation.Soldier
                 runner.StartRunning();
             }
 
-            if (!isInitial && hasGround)
+            if (isInitial)
+            {
+                go.transform.position = transform.position;
+                body.position = transform.position;
+                body.linearVelocity = Vector2.zero;
+            }
+            else if (hasGround)
             {
                 go.transform.position = groundedTarget;
                 body.position = groundedTarget;

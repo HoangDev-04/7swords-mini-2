@@ -2,6 +2,7 @@ using System;
 using Code.Domain;
 using Code.Presentation.Animation;
 using Code.Presentation.Player;
+using Code.Presentation.Run;
 using UnityEngine;
 
 namespace Code.Presentation.Soldier
@@ -47,6 +48,12 @@ namespace Code.Presentation.Soldier
             _coyoteTime = coyoteTime;
             _jumpBufferTime = jumpBufferTime;
             _gate = new JumpGate(coyoteTime, jumpBufferTime);
+            _jumpPointX = float.MinValue;
+            _jumpReleasePointX = float.MinValue;
+            _jumpReleaseVelocityMultiplier = 0f;
+            _running = false;
+            _fell = false;
+            enabled = true;
             _body = GetComponent<Rigidbody2D>();
             _collider = GetComponent<Collider2D>();
             _animator = GetComponentInChildren<SpineAnimator>();
@@ -117,6 +124,14 @@ namespace Code.Presentation.Soldier
         {
             if (!_activated || !_running)
             {
+                return;
+            }
+
+            if (TimerManager.Instance != null && (TimerManager.Instance.IsPaused || TimerManager.Instance.IsEnded))
+            {
+                var idleVel = _body.linearVelocity;
+                idleVel.x = 0f;
+                _body.linearVelocity = idleVel;
                 return;
             }
 

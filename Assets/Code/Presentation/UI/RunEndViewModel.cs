@@ -1,3 +1,4 @@
+using Code.Presentation.Run;
 using Cysharp.Threading.Tasks;
 using Framework.Domain.Contracts;
 using Framework.Presentation.Mvvm;
@@ -30,12 +31,6 @@ namespace Code.Presentation.UI
 
         public ICommand RestartCommand { get; }
 
-        [UnityEngine.RuntimeInitializeOnLoadMethod(UnityEngine.RuntimeInitializeLoadType.BeforeSceneLoad)]
-        private static void ResetTimeScale()
-        {
-            UnityEngine.Time.timeScale = 1f;
-        }
-
         public void ShowWin()
         {
             Title = "YOU WIN";
@@ -46,6 +41,12 @@ namespace Code.Presentation.UI
         {
             Title = "YOU LOSE";
             Show();
+        }
+
+        public void ResetForRestart()
+        {
+            IsVisible = false;
+            Title = string.Empty;
         }
 
         private void Show()
@@ -65,12 +66,22 @@ namespace Code.Presentation.UI
                 Cysharp.Threading.Tasks.DelayType.UnscaledDeltaTime);
 
             IsVisible = true;
-            UnityEngine.Time.timeScale = 0f;
         }
 
         private void Restart()
         {
-            UnityEngine.Time.timeScale = 1f;
+            var gameManager = UnityEngine.Object.FindFirstObjectByType<GameManager>();
+            if (gameManager != null)
+            {
+                ResetForRestart();
+                ScreenFader.FadeOutIn(() =>
+                {
+                    gameManager.Restart();
+                    return UniTask.CompletedTask;
+                }).Forget();
+                return;
+            }
+
             int sceneIndex = SceneManager.GetActiveScene().buildIndex;
             ScreenFader.FadeOutIn(() => SceneManager.LoadSceneAsync(sceneIndex).ToUniTask()).Forget();
         }

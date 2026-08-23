@@ -1,3 +1,5 @@
+using Code.Presentation.UI;
+using Framework.Domain.Contracts;
 using Framework.Infrastructure.Pooling;
 using Code.Presentation;
 using Code.Presentation.Map;
@@ -55,6 +57,26 @@ namespace Code.Installers
                 Resolution.Lazy);
 
             containerBuilder.RegisterType(typeof(PoolService), Lifetime.Singleton, Resolution.Lazy);
+
+            containerBuilder.RegisterFactory<TimerManager>(
+                _ => new TimerManager(),
+                Lifetime.Singleton,
+                Resolution.Lazy);
+
+            containerBuilder.RegisterFactory<PauseViewModel>(
+                container => new PauseViewModel(container.Resolve<IEventBus>()),
+                Lifetime.Transient,
+                Resolution.Lazy);
+
+            containerBuilder.RegisterFactory<RunEndViewModel>(
+                container => new RunEndViewModel(container.Resolve<IEventBus>()),
+                Lifetime.Transient,
+                Resolution.Lazy);
+
+            containerBuilder.RegisterFactory<RunHudViewModel>(
+                container => new RunHudViewModel(container.Resolve<IEventBus>()),
+                Lifetime.Transient,
+                Resolution.Lazy);
         }
     }
 }

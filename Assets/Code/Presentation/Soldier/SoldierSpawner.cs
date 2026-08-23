@@ -2,6 +2,7 @@ using Code.Domain;
 using Code.Presentation.Map;
 using Code.Presentation.Run;
 using Code.Presentation.SO;
+using Framework.Infrastructure.Pooling;
 using Reflex.Attributes;
 using UnityEngine;
 
@@ -11,10 +12,12 @@ namespace Code.Presentation.Soldier
     {
         [Inject] private SoldierConfig _config = null!;
         [Inject] private MapGenerationConfig _mapConfig = null!;
+        [Inject] private PoolService _poolService = null!;
 
         [SerializeField] private GameObject _soldierPrefab = null!;
 
         private MapBuilder _map = null!;
+        private readonly System.Collections.Generic.List<GameObject> _spawnedSoldiers = new();
         private bool _spawned;
 
         private void Update()
@@ -40,6 +43,22 @@ namespace Code.Presentation.Soldier
                 _spawned = true;
                 enabled = false;
             }
+        }
+
+        public void ResetForReuse()
+        {
+            foreach (GameObject soldier in _spawnedSoldiers)
+            {
+                if (soldier != null)
+                {
+                    _poolService.Release(soldier);
+                }
+            }
+
+            _spawnedSoldiers.Clear();
+            _spawned = false;
+            _map = null!;
+            enabled = true;
         }
 
         private int SpawnAll(MapPlan plan)
@@ -86,8 +105,17 @@ namespace Code.Presentation.Soldier
 
         private void Spawn(float x, float y)
         {
-            var go = Instantiate(_soldierPrefab, transform);
+            var go = _poolService.Get(_soldierPrefab, spawned => spawned.transform.SetParent(transform));
             go.transform.position = new Vector3(x, y + _config.GroundOffset, 0f);
+            Rigidbody2D? body = go.GetComponent<Rigidbody2D>();
+            if (body != null)
+            {
+                body.position = go.transform.position;
+                body.rotation = 0f;
+                body.linearVelocity = Vector2.zero;
+                body.angularVelocity = 0f;
+            }
+            _spawnedSoldiers.Add(go);
         }
     }
 }

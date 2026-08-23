@@ -50,7 +50,10 @@ namespace Code.Presentation.Map
         {
             foreach (var go in _spawned)
             {
-                _poolService.Release(go);
+                if (go != null)
+                {
+                    _poolService.Release(go);
+                }
             }
             _spawned.Clear();
 
@@ -74,7 +77,6 @@ namespace Code.Presentation.Map
             };
             Plan = new MapPlanGenerator(Seed, _config.MaxJumpDistance, _config.MapLength, mapParams, library.ToChunkPool()).Generate();
             BuildChunks(Plan, library, _chunkRoot);
-            BuildFinishLine(Plan.FinishX);
         }
 
         private void BuildChunks(MapPlan plan, ChunkLibrary library, Transform root)
@@ -166,19 +168,6 @@ namespace Code.Presentation.Map
             {
                 obstacle.transform.position += Vector3.up * (groundY.Value - col.bounds.min.y);
             }
-        }
-
-        //build finish line-end game
-        private void BuildFinishLine(float finishX)
-        {
-            var finish = new GameObject("FinishLine");
-            finish.transform.SetParent(transform, false);
-            finish.transform.position = new Vector3(finishX, 0f, 0f);
-            var collider = finish.AddComponent<BoxCollider2D>();
-            collider.isTrigger = true;
-            collider.size = new Vector2(0.5f, 12f);
-            collider.offset = new Vector2(0f, 4f);
-            finish.AddComponent<FinishLine>();
         }
     }
 }

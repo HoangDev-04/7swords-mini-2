@@ -1,6 +1,5 @@
 using Code.Presentation.Run;
 using Code.Presentation.Soldier;
-using Framework.Domain.Contracts;
 using Loxodon.Framework.Binding;
 using Loxodon.Framework.Binding.Builder;
 using Loxodon.Framework.Views;
@@ -13,18 +12,15 @@ namespace Code.Presentation.UI
 {
     public sealed class RunEndView : UIView
     {
-        [Inject] private IEventBus _eventBus = null!;
+        [Inject] private RunEndViewModel _viewModel = null!;
         [SerializeField] private RunTimer _timer = null!;
 
         public GameObject panel = null!;
         public TMP_Text titleText = null!;
         public Button restartButton = null!;
 
-        private RunEndViewModel _viewModel = null!;
-
         protected override void Start()
         {
-            _viewModel = new RunEndViewModel(_eventBus);
             this.SetDataContext(_viewModel);
 
             BindingSet<RunEndView, RunEndViewModel> bindingSet = this.CreateBindingSet<RunEndView, RunEndViewModel>();
@@ -47,6 +43,7 @@ namespace Code.Presentation.UI
 
             SoldierSquad.SquadWiped -= OnSquadWiped;
             SoldierSquad.LeadDied -= OnLeadDied;
+            _viewModel?.Dispose();
             base.OnDestroy();
         }
 
