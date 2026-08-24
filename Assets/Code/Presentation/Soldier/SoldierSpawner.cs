@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using Code.Domain;
 using Code.Presentation.Map;
 using Code.Presentation.Run;
@@ -17,7 +18,7 @@ namespace Code.Presentation.Soldier
         [SerializeField] private GameObject _soldierPrefab = null!;
 
         private MapBuilder _map = null!;
-        private readonly System.Collections.Generic.List<GameObject> _spawnedSoldiers = new();
+        private readonly List<GameObject> _spawnedSoldiers = new();
         private bool _spawned;
 
         private void Update()
@@ -47,7 +48,7 @@ namespace Code.Presentation.Soldier
 
         public void ResetForReuse()
         {
-            foreach (GameObject soldier in new System.Collections.Generic.List<GameObject>(_spawnedSoldiers))
+            foreach (GameObject soldier in new List<GameObject>(_spawnedSoldiers))
             {
                 if (soldier != null)
                 {

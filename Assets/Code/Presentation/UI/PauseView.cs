@@ -53,7 +53,6 @@ namespace Code.Presentation.UI
 
         private void UpdateVisibility()
         {
-            // ponytail: keep host GO active so ESC InputAction stays enabled; toggle visibility via CanvasGroup (native platform feature).
             bool visible = _viewModel.IsVisible;
             _group.alpha = visible ? 1f : 0f;
             _group.interactable = visible;

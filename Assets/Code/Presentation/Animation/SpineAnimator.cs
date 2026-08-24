@@ -1,3 +1,4 @@
+using Code.Application;
 using Spine.Unity;
 using UnityEngine;
 
@@ -9,10 +10,10 @@ namespace Code.Presentation.Animation
     {
         public static AnimState ResolveState(bool grounded) => grounded ? AnimState.Run : AnimState.Jump;
 
-        [SerializeField] private string _idleClip = "Idle";
-        [SerializeField] private string _runClip = "Run";
-        [SerializeField] private string _jumpClip = "Jump";
-        [SerializeField] private string _dieClip = "Jump2";
+        [SerializeField] private string _idleClip = Constants.ANIM_IDLE;
+        [SerializeField] private string _runClip = Constants.ANIM_RUN;
+        [SerializeField] private string _jumpClip = Constants.ANIM_JUMP;
+        [SerializeField] private string _dieClip = Constants.ANIM_DIE;
 
         private SkeletonAnimation? _skeleton;
         private AnimState _current = AnimState.Idle;

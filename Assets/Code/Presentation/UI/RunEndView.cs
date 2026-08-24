@@ -1,4 +1,5 @@
 using System;
+using Code.Application;
 using Code.Presentation.Run;
 using Code.Presentation.Soldier;
 using Framework.Infrastructure.Input;
@@ -34,7 +35,7 @@ namespace Code.Presentation.UI
             _timer.TimeUp += OnTimeUp;
             SoldierSquad.SquadWiped += OnSquadWiped;
             SoldierSquad.LeadDied += OnLeadDied;
-            _restartSubscription = _input.Subscribe("Restart", _ => OnRestartInput());
+            _restartSubscription = _input.Subscribe(Constants.INPUT_RESTART, _ => OnRestartInput());
         }
 
         protected override void OnDestroy()

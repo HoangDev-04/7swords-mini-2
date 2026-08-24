@@ -1,3 +1,4 @@
+using Code.Application;
 using Code.Presentation.Run;
 using Cysharp.Threading.Tasks;
 using Framework.Domain.Contracts;
@@ -59,11 +60,11 @@ namespace Code.Presentation.UI
             ShowAfterDelay().Forget();
         }
 
-        private async Cysharp.Threading.Tasks.UniTaskVoid ShowAfterDelay()
+        private async UniTaskVoid ShowAfterDelay()
         {
-            await Cysharp.Threading.Tasks.UniTask.Delay(
-                System.TimeSpan.FromSeconds(Code.Application.Constants.END_DELAY_SECONDS),
-                Cysharp.Threading.Tasks.DelayType.UnscaledDeltaTime);
+            await UniTask.Delay(
+                System.TimeSpan.FromSeconds(Constants.END_DELAY_SECONDS),
+                DelayType.UnscaledDeltaTime);
 
             IsVisible = true;
         }

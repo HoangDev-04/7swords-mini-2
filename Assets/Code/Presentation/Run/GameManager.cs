@@ -4,9 +4,9 @@ using Code.Domain.Events;
 using Code.Presentation.Map;
 using Code.Presentation.Soldier;
 using Framework.Domain.Contracts;
+using Framework.Infrastructure.Input;
 using Reflex.Attributes;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 namespace Code.Presentation.Run
 {
@@ -20,10 +20,8 @@ namespace Code.Presentation.Run
     {
         [Inject] private IEventBus _eventBus = null!;
         [Inject] private TimerManager _timerManager = null!;
+        [Inject] private InputManager _input = null!;
 
-        [SerializeField] private InputActionAsset _gameplayActions = null!;
-
-        private InputActionMap _gameplayMap = null!;
         private IDisposable? _pauseToggleSubscription;
         private RunTimer _runTimer = null!;
         private bool _isPaused;
@@ -34,7 +32,6 @@ namespace Code.Presentation.Run
 
         private void OnEnable()
         {
-            _gameplayMap = _gameplayActions.FindActionMap(Constants.INPUT_MAP_PLAYER, throwIfNotFound: false);
             _runTimer = FindFirstObjectByType<RunTimer>();
             _runTimer.TimeUp += EndRun;
             SoldierSquad.SquadWiped += EndRun;
@@ -80,23 +77,13 @@ namespace Code.Presentation.Run
 
         public void SetCountdownLock(bool locked)
         {
-            if (_gameplayMap == null)
-            {
-                _gameplayMap = _gameplayActions.FindActionMap(Constants.INPUT_MAP_PLAYER, throwIfNotFound: false);
-            }
-
-            if (_gameplayMap == null)
-            {
-                return;
-            }
-
             if (locked)
             {
-                _gameplayMap.Disable();
+                _input.DisableMap(Constants.INPUT_MAP_PLAYER);
             }
             else if (!_isPaused)
             {
-                _gameplayMap.Enable();
+                _input.EnableMap(Constants.INPUT_MAP_PLAYER);
             }
         }
 
@@ -115,16 +102,13 @@ namespace Code.Presentation.Run
 
             AudioListener.pause = paused;
 
-            if (_gameplayMap != null)
+            if (paused)
             {
-                if (paused)
-                {
-                    _gameplayMap.Disable();
-                }
-                else
-                {
-                    _gameplayMap.Enable();
-                }
+                _input.DisableMap(Constants.INPUT_MAP_PLAYER);
+            }
+            else
+            {
+                _input.EnableMap(Constants.INPUT_MAP_PLAYER);
             }
         }
 

@@ -63,7 +63,6 @@ namespace Code.Presentation.Run
             }
 
             IsEnded = true;
-            // If paused when run ends, clear pause but keep Ended frozen
             if (IsPaused)
             {
                 IsPaused = false;

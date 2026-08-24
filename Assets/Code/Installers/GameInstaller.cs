@@ -53,7 +53,7 @@ namespace Code.Installers
 
             containerBuilder.RegisterFactory<FeelResolver>(
                 container => new FeelResolver(
-                    container.Resolve<Framework.Domain.Contracts.IEventBus>(),
+                    container.Resolve<IEventBus>(),
                     container.Resolve<FeelMap>(),
                     container.Resolve<IFeelPlayer>()),
                 Lifetime.Singleton,

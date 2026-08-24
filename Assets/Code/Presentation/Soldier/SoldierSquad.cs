@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using Code.Application;
 using Code.Domain.Events;
 using Code.Presentation.Run;
 using Code.Presentation.VFX;
@@ -47,7 +48,7 @@ namespace Code.Presentation.Soldier
 
         public void ResetForReuse()
         {
-            var snapshot = new System.Collections.Generic.List<Soldier>(_troops);
+            var snapshot = new List<Soldier>(_troops);
             foreach (Soldier troop in snapshot)
             {
                 if (troop == null)
@@ -91,7 +92,7 @@ namespace Code.Presentation.Soldier
 
         private void OnEnable()
         {
-            _jumpSubscription = _input.Subscribe("Jump", OnJumpPressed, OnJumpReleased);
+            _jumpSubscription = _input.Subscribe(Constants.INPUT_JUMP, OnJumpPressed, OnJumpReleased);
             _runStartedSubscription = _eventBus.Subscribe<RunStarted>(_ => StartRunning());
         }
 

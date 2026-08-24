@@ -1,4 +1,5 @@
 using System;
+using Code.Application;
 using Code.Presentation.Run;
 using Framework.Infrastructure.Input;
 using LitMotion;
@@ -46,7 +47,7 @@ namespace Code.Presentation.UI
                 countdownLabel.gameObject.SetActive(false);
             }
 
-            _startSubscription = _input.Subscribe("Start", _ => OnStartInput());
+            _startSubscription = _input.Subscribe(Constants.INPUT_START, _ => OnStartInput());
         }
 
         private void Update()
