@@ -45,7 +45,8 @@ namespace Code.Presentation.Soldier
 
         public void ResetForReuse()
         {
-            foreach (Soldier troop in _troops)
+            var snapshot = new System.Collections.Generic.List<Soldier>(_troops);
+            foreach (Soldier troop in snapshot)
             {
                 if (troop == null)
                 {
@@ -60,7 +61,13 @@ namespace Code.Presentation.Soldier
                 }
 
                 troop.Died -= OnSoldierDied;
+                // fallback: if pool already released this instance via spawner, just deactivate
+                int beforeActive = troop.gameObject.activeSelf ? 1 : 0;
                 _poolService.Release(troop.gameObject);
+                if (troop.gameObject.activeSelf && beforeActive == 1)
+                {
+                    troop.gameObject.SetActive(false);
+                }
             }
 
             _troops.Clear();
@@ -184,6 +191,17 @@ namespace Code.Presentation.Soldier
 
         public void TryPickUp(Soldier soldier)
         {
+            if (!_running)
+            {
+                return;
+            }
+
+            Transform headTf = Head ?? soldier.transform;
+            if (Vector2.Distance(soldier.transform.position, headTf.position) > 1.2f)
+            {
+                return;
+            }
+
             if (!soldier.IsIdle)
             {
                 return;
@@ -417,4 +435,5 @@ namespace Code.Presentation.Soldier
         }
     }
 }
+
 

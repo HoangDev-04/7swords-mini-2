@@ -47,7 +47,7 @@ namespace Code.Presentation.Soldier
 
         public void ResetForReuse()
         {
-            foreach (GameObject soldier in _spawnedSoldiers)
+            foreach (GameObject soldier in new System.Collections.Generic.List<GameObject>(_spawnedSoldiers))
             {
                 if (soldier != null)
                 {
@@ -67,7 +67,7 @@ namespace Code.Presentation.Soldier
             int count = 0;
             foreach (var segment in plan.Segments)
             {
-                for (float x = Mathf.Max(segment.Start + _mapConfig.ChunkLibrary.SoldierGapMargin, 3f); x < segment.End - _mapConfig.ChunkLibrary.SoldierGapMargin; x += _config.Spacing)
+                for (float x = Mathf.Max(segment.Start + _mapConfig.ChunkLibrary.SoldierGapMargin, _mapConfig.CleanStart, 3f); x < segment.End - _mapConfig.ChunkLibrary.SoldierGapMargin; x += _config.Spacing)
                 {
                     if (OverlapsSlot(x, plan))
                     {
@@ -119,4 +119,6 @@ namespace Code.Presentation.Soldier
         }
     }
 }
+
+
 

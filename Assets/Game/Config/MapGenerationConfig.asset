@@ -17,5 +17,5 @@ MonoBehaviour:
   _obstacleDensityEarly: 0.27916667
   _obstacleDensityLate: 0.35
   _minObstacleChunkLength: 8
-  _cleanStart: 30
-  _cleanEnd: 30
+  _cleanStart: 20
+  _cleanEnd: 20

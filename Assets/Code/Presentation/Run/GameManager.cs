@@ -130,9 +130,9 @@ namespace Code.Presentation.Run
 
         public void Restart()
         {
-            FindFirstObjectByType<MapBuilder>().Rebuild();
-            FindFirstObjectByType<SoldierSpawner>().ResetForReuse();
-            FindFirstObjectByType<SoldierSquad>().ResetForReuse();
+            foreach (var builder in FindObjectsByType<MapBuilder>(FindObjectsSortMode.None)) builder.Rebuild();
+            foreach (var spawner in FindObjectsByType<SoldierSpawner>(FindObjectsSortMode.None)) spawner.ResetForReuse();
+            foreach (var squad in FindObjectsByType<SoldierSquad>(FindObjectsSortMode.None)) squad.ResetForReuse();
             _isPaused = false;
             _runState = RunState.Running;
             _timerManager.ResetRun();
@@ -149,3 +149,4 @@ namespace Code.Presentation.Run
         }
     }
 }
+
