@@ -4,6 +4,7 @@ using Code.Domain.Events;
 using Code.Presentation.Run;
 using Code.Presentation.VFX;
 using Framework.Domain.Contracts;
+using Framework.Infrastructure.Input;
 using Framework.Infrastructure.Pooling;
 using Reflex.Attributes;
 using UnityEngine;
@@ -17,14 +18,15 @@ namespace Code.Presentation.Soldier
         [Inject] private RunConfig _runConfig = null!;
         [Inject] private IEventBus _eventBus = null!;
         [Inject] private PoolService _poolService = null!;
+        [Inject] private InputManager _input = null!;
 
         [SerializeField] private Soldier _soldierPrefab = null!;
         [SerializeField] private Soldier? _leadPrefab;
-        [SerializeField] private InputActionReference _jumpAction = null!;
         [SerializeField] private ParticleSystem? _smokeVfxPrefab;
 
         private readonly List<Soldier> _troops = new();
         private IDisposable? _runStartedSubscription;
+        private IDisposable? _jumpSubscription;
         private Vector3 _startPosition;
         private bool _running;
         private bool _wiped;
@@ -89,16 +91,14 @@ namespace Code.Presentation.Soldier
 
         private void OnEnable()
         {
-            _jumpAction.action.Enable();
-            _jumpAction.action.started += OnJumpPressed;
-            _jumpAction.action.canceled += OnJumpReleased;
+            _jumpSubscription = _input.Subscribe("Jump", OnJumpPressed, OnJumpReleased);
             _runStartedSubscription = _eventBus.Subscribe<RunStarted>(_ => StartRunning());
         }
 
         private void OnDisable()
         {
-            _jumpAction.action.started -= OnJumpPressed;
-            _jumpAction.action.canceled -= OnJumpReleased;
+            _jumpSubscription?.Dispose();
+            _jumpSubscription = null;
             _runStartedSubscription?.Dispose();
             _runStartedSubscription = null;
         }

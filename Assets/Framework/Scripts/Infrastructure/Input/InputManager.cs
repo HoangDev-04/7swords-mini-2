@@ -39,7 +39,17 @@ namespace Framework.Infrastructure.Input
         {
             var action = GetAction(actionName);
             action.performed += onPerformed;
-            return new Unsubscriber(action, onPerformed);
+            action.Enable();
+            return new Unsubscriber(action, performed: onPerformed);
+        }
+
+        public IDisposable Subscribe(string actionName, Action<InputAction.CallbackContext> onStarted, Action<InputAction.CallbackContext> onCanceled)
+        {
+            var action = GetAction(actionName);
+            action.started += onStarted;
+            action.canceled += onCanceled;
+            action.Enable();
+            return new Unsubscriber(action, started: onStarted, canceled: onCanceled);
         }
 
         public void Dispose() => Disable();
@@ -58,13 +68,21 @@ namespace Framework.Infrastructure.Input
         private sealed class Unsubscriber : IDisposable
         {
             private readonly InputAction _action;
-            private readonly Action<InputAction.CallbackContext> _handler;
+            private readonly Action<InputAction.CallbackContext>? _performed;
+            private readonly Action<InputAction.CallbackContext>? _started;
+            private readonly Action<InputAction.CallbackContext>? _canceled;
             private bool _disposed;
 
-            public Unsubscriber(InputAction action, Action<InputAction.CallbackContext> handler)
+            public Unsubscriber(
+                InputAction action,
+                Action<InputAction.CallbackContext>? performed = null,
+                Action<InputAction.CallbackContext>? started = null,
+                Action<InputAction.CallbackContext>? canceled = null)
             {
                 _action = action;
-                _handler = handler;
+                _performed = performed;
+                _started = started;
+                _canceled = canceled;
             }
 
             public void Dispose()
@@ -75,7 +93,20 @@ namespace Framework.Infrastructure.Input
                 }
 
                 _disposed = true;
-                _action.performed -= _handler;
+                if (_performed != null)
+                {
+                    _action.performed -= _performed;
+                }
+
+                if (_started != null)
+                {
+                    _action.started -= _started;
+                }
+
+                if (_canceled != null)
+                {
+                    _action.canceled -= _canceled;
+                }
             }
         }
     }

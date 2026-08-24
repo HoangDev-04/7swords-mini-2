@@ -1,7 +1,6 @@
 using System;
 using Code.Domain;
 using Code.Presentation.Animation;
-using Code.Presentation.Player;
 using Code.Presentation.Run;
 using UnityEngine;
 
@@ -20,7 +19,6 @@ namespace Code.Presentation.Soldier
         private float _fallDeathY;
         private Transform _head = null!;
         private int _formationIndex;
-        private float _troopSpacing;
         private float _clusterOffsetX;
         private float _jumpPointX = float.MinValue;
         private float _jumpReleasePointX = float.MinValue;
@@ -30,9 +28,7 @@ namespace Code.Presentation.Soldier
         private bool _activated;
         private bool _running;
         private bool _fell;
-        private Collider2D _collider = null!;
         private SpineAnimator _animator = null!;
-        private Soldier _soldier = null!;
 
         public void Activate(float runSpeed, float jumpVelocity, float fallGravity,
             float coyoteTime, float jumpBufferTime, float fallDeathY,
@@ -44,7 +40,6 @@ namespace Code.Presentation.Soldier
             _fallDeathY = fallDeathY;
             _head = head;
             _formationIndex = formationIndex;
-            _troopSpacing = troopSpacing;
             _coyoteTime = coyoteTime;
             _jumpBufferTime = jumpBufferTime;
             _gate = new JumpGate(coyoteTime, jumpBufferTime);
@@ -55,9 +50,7 @@ namespace Code.Presentation.Soldier
             _fell = false;
             enabled = true;
             _body = GetComponent<Rigidbody2D>();
-            _collider = GetComponent<Collider2D>();
             _animator = GetComponentInChildren<SpineAnimator>();
-            _soldier = GetComponent<Soldier>();
             _activated = true;
         }
 

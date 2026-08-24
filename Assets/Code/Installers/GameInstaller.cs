@@ -1,5 +1,6 @@
 using Code.Presentation.UI;
 using Framework.Domain.Contracts;
+using Framework.Infrastructure.Input;
 using Framework.Infrastructure.Pooling;
 using Code.Presentation;
 using Code.Presentation.Map;
@@ -8,6 +9,7 @@ using Code.Presentation.Soldier;
 using Framework.Feel;
 using Reflex.Core;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using Lifetime = Reflex.Enums.Lifetime;
 using Resolution = Reflex.Enums.Resolution;
 
@@ -20,6 +22,7 @@ namespace Code.Installers
         [SerializeField] private MapGenerationConfig _mapGenConfig = null!;
         [SerializeField] private FeelMap _feelMap = null!;
         [SerializeField] private FeelPlayer _feelPlayer = null!;
+        [SerializeField] private InputActionAsset _actions = null!;
 
         public void InstallBindings(ContainerBuilder containerBuilder)
         {
@@ -70,12 +73,17 @@ namespace Code.Installers
 
             containerBuilder.RegisterFactory<RunEndViewModel>(
                 container => new RunEndViewModel(container.Resolve<IEventBus>()),
-                Lifetime.Transient,
+                Lifetime.Singleton,
                 Resolution.Lazy);
 
             containerBuilder.RegisterFactory<RunHudViewModel>(
                 container => new RunHudViewModel(container.Resolve<IEventBus>()),
                 Lifetime.Transient,
+                Resolution.Lazy);
+
+            containerBuilder.RegisterFactory<InputManager>(
+                _ => new InputManager(_actions),
+                Lifetime.Singleton,
                 Resolution.Lazy);
         }
     }

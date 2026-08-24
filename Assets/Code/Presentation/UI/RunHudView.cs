@@ -1,4 +1,6 @@
+using System;
 using Code.Presentation.Run;
+using Framework.Infrastructure.Input;
 using LitMotion;
 using Loxodon.Framework.Binding;
 using Loxodon.Framework.Binding.Builder;
@@ -12,14 +14,17 @@ namespace Code.Presentation.UI
     public sealed class RunHudView : UIView
     {
         [Inject] private RunHudViewModel _viewModel = null!;
+        [Inject] private InputManager _input = null!;
 
         [SerializeField] private RunTimer _timer = null!;
+        [SerializeField] private GameObject _startPrompt = null!;
 
         public TMP_Text timerLabel = null!;
         public TMP_Text soldierLabel = null!;
         public TMP_Text countdownLabel = null!;
 
         private MotionHandle _countdownHandle;
+        private IDisposable? _startSubscription;
 
         protected override void Start()
         {
@@ -40,6 +45,8 @@ namespace Code.Presentation.UI
             {
                 countdownLabel.gameObject.SetActive(false);
             }
+
+            _startSubscription = _input.Subscribe("Start", _ => OnStartInput());
         }
 
         private void Update()
@@ -73,8 +80,26 @@ namespace Code.Presentation.UI
             }
         }
 
+        private void OnStartInput()
+        {
+            var session = FindFirstObjectByType<RunSession>();
+            if (session != null)
+            {
+                session.StartRun();
+            }
+
+            if (_startPrompt != null)
+            {
+                _startPrompt.SetActive(false);
+            }
+
+            _startSubscription?.Dispose();
+            _startSubscription = null;
+        }
+
         protected override void OnDestroy()
         {
+            _startSubscription?.Dispose();
             _countdownHandle.TryCancel();
             _viewModel?.Dispose();
             base.OnDestroy();

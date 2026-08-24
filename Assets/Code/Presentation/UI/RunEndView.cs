@@ -1,23 +1,26 @@
+using System;
 using Code.Presentation.Run;
 using Code.Presentation.Soldier;
+using Framework.Infrastructure.Input;
 using Loxodon.Framework.Binding;
 using Loxodon.Framework.Binding.Builder;
 using Loxodon.Framework.Views;
 using Reflex.Attributes;
 using TMPro;
 using UnityEngine;
-using UnityEngine.UI;
 
 namespace Code.Presentation.UI
 {
     public sealed class RunEndView : UIView
     {
         [Inject] private RunEndViewModel _viewModel = null!;
+        [Inject] private InputManager _input = null!;
         [SerializeField] private RunTimer _timer = null!;
 
         public GameObject panel = null!;
         public TMP_Text titleText = null!;
-        public Button restartButton = null!;
+
+        private IDisposable? _restartSubscription;
 
         protected override void Start()
         {
@@ -26,16 +29,17 @@ namespace Code.Presentation.UI
             BindingSet<RunEndView, RunEndViewModel> bindingSet = this.CreateBindingSet<RunEndView, RunEndViewModel>();
             bindingSet.Bind(panel).For(v => v.activeSelf).To(vm => vm.IsVisible).OneWay();
             bindingSet.Bind(titleText).For(v => v.text).To(vm => vm.Title).OneWay();
-            bindingSet.Bind(restartButton).For(v => v.onClick).To(vm => vm.RestartCommand);
             bindingSet.Build();
 
             _timer.TimeUp += OnTimeUp;
             SoldierSquad.SquadWiped += OnSquadWiped;
             SoldierSquad.LeadDied += OnLeadDied;
+            _restartSubscription = _input.Subscribe("Restart", _ => OnRestartInput());
         }
 
         protected override void OnDestroy()
         {
+            _restartSubscription?.Dispose();
             if (_timer != null)
             {
                 _timer.TimeUp -= OnTimeUp;
@@ -60,6 +64,14 @@ namespace Code.Presentation.UI
         private void OnLeadDied()
         {
             _viewModel.ShowLose();
+        }
+
+        private void OnRestartInput()
+        {
+            if (_viewModel != null && _viewModel.IsVisible)
+            {
+                _viewModel.RestartCommand.Execute(null);
+            }
         }
     }
 }

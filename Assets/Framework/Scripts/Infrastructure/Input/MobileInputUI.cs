@@ -5,12 +5,6 @@ using UnityEngine.UI;
 
 namespace Framework.Infrastructure.Input
 {
-    /// <summary>
-    /// Builds runtime mobile on-screen controls (joystick + buttons) that feed existing
-    /// actions through Input System's virtual device mechanism. The control paths default
-    /// to gamepad bindings already present in typical action assets, so no action wiring
-    /// is required - the virtual device is picked up automatically.
-    /// </summary>
     public static class MobileInputUI
     {
         public const string DefaultStickPath = "<Gamepad>/leftStick";

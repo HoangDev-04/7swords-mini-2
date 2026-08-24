@@ -426,10 +426,10 @@ TextureImporter:
       name: Tile_HaNoi_12
       rect:
         serializedVersion: 2
-        x: 384
+        x: 641
         y: 895
-        width: 382
-        height: 255
+        width: 127
+        height: 256
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -488,6 +488,50 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Tile_HaNoi_15
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 649
+        width: 373
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b96339695dc2a684b8ea98182fbde717
+      internalID: 1505870215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile_HaNoi_16
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 895
+        width: 256
+        height: 257
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7101bc50f6a0c349b1052f4219b73d2
+      internalID: -1793920989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -509,6 +553,8 @@ TextureImporter:
       Tile_HaNoi_12: 1252678954
       Tile_HaNoi_13: -655088568
       Tile_HaNoi_14: 1651973167
+      Tile_HaNoi_15: 1505870215
+      Tile_HaNoi_16: -1793920989
       Tile_HaNoi_2: 59244004730306041
       Tile_HaNoi_3: -415836596963673200
       Tile_HaNoi_4: 679611615977822922
