@@ -20,6 +20,15 @@ namespace Code.Presentation.Animation
 
         private void Awake() => _skeleton = GetComponent<SkeletonAnimation>();
 
+        private void OnEnable()
+        {
+            _current = AnimState.Idle;
+            if (_skeleton != null && _skeleton.AnimationState != null)
+            {
+                _skeleton.AnimationState.SetAnimation(0, _idleClip, true);
+            }
+        }
+
         public void SetState(AnimState state)
         {
             if (state == _current || _skeleton == null) return;

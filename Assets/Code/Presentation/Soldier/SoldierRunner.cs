@@ -30,6 +30,13 @@ namespace Code.Presentation.Soldier
         private bool _fell;
         private SpineAnimator _animator = null!;
 
+        private void OnEnable()
+        {
+            _activated = false;
+            _running = false;
+            _fell = false;
+        }
+
         public void Activate(float runSpeed, float jumpVelocity, float fallGravity,
             float coyoteTime, float jumpBufferTime, float fallDeathY,
             Transform head, int formationIndex, float troopSpacing)

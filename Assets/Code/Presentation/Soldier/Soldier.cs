@@ -24,6 +24,8 @@ namespace Code.Presentation.Soldier
         private bool _dying;
         private SkeletonAnimation? _skeleton;
         private Color _originalColor;
+        private Vector3 _originalScale = Vector3.one;
+        private bool _scaleCaptured;
 
         private void EnsureSkeleton()
         {
@@ -171,6 +173,12 @@ namespace Code.Presentation.Soldier
         private void ResetCorpseState()
         {
             _dying = false;
+            if (!_scaleCaptured)
+            {
+                _originalScale = transform.localScale;
+                _scaleCaptured = true;
+            }
+            transform.localScale = _originalScale;
             transform.rotation = Quaternion.Euler(0f, transform.eulerAngles.y, 0f);
 
             if (_skeleton != null)

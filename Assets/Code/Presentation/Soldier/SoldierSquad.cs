@@ -249,7 +249,7 @@ namespace Code.Presentation.Soldier
 
             foreach (Soldier troop in _troops)
             {
-                BoxCollider2D? other = troop.GetComponent<BoxCollider2D>();
+                CapsuleCollider2D? other = troop.GetComponent<CapsuleCollider2D>();
                 if (other != null)
                 {
                     Physics2D.IgnoreCollision(collider, other, true);
@@ -315,6 +315,13 @@ namespace Code.Presentation.Soldier
 
         private void OnSoldierDied(Soldier soldier)
         {
+            soldier.Died -= OnSoldierDied;
+            SoldierRunner? deadRunner = soldier.GetComponent<SoldierRunner>();
+            if (deadRunner != null)
+            {
+                deadRunner.Fell -= OnTroopFell;
+            }
+
             TroopPickupTrigger? trigger = soldier.GetComponent<TroopPickupTrigger>();
             if (trigger != null)
             {
